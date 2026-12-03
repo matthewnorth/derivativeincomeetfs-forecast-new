@@ -2,7 +2,7 @@
 
 Updated 2026-12-03 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**178** forecasts settled · **157** scored · **21** void (the answer was already public when it was made, so it does not count) · **245** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**179** forecasts settled · **158** scored · **21** void (the answer was already public when it was made, so it does not count) · **246** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 146 | 71% | 21% |
-| Last 30 days | 146 | 71% | 21% |
+| All time | 147 | 70% | 21% |
+| Last 30 days | 147 | 70% | 21% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -25,10 +25,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Grayscale | 3 | 33% | 131% |
 | Global X | 2 | 100% | 8% |
 | First Trust | 1 | 100% | 0% |
+| Amplify | 1 | 0% | 42% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 57 | 65% | 35% |
+| range-prov-v1 | 58 | 64% | 35% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 53 | 75% | 13% |
@@ -48,6 +49,7 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-03 | BITY | $0.4187–$0.5712 | $0.3758 below |
 | 2026-12-03 | BABO | $0.0344–$0.0542 | $0.0314 below |
 | 2026-12-03 | AMZY | $0.0607–$0.0989 | $0.1006 above |
 | 2026-12-01 | IWMY | $0.092–$0.0977 | $0.0909 below |
@@ -57,7 +59,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-11-25 | HMYY | $0.0688–$0.0736 | $0.068 below |
 | 2026-11-25 | COYY | $0.1167–$0.1302 | $0.083 below |
 | 2026-11-24 | UNHW | $0.151–$0.3307 | $0.3815 above |
-| 2026-11-23 | GDXW | $0.2342–$0.6627 | $0.2081 below |
 
 ## Check it yourself
 
