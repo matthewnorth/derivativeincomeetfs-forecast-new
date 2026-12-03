@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-02 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-03 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**176** forecasts settled · **155** scored · **21** void (the answer was already public when it was made, so it does not count) · **246** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**177** forecasts settled · **156** scored · **21** void (the answer was already public when it was made, so it does not count) · **245** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 144 | 72% | 20% |
-| Last 30 days | 144 | 72% | 20% |
+| All time | 145 | 71% | 20% |
+| Last 30 days | 145 | 71% | 20% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
 | GraniteShares | 37 | 84% | 4% |
-| YieldMax | 24 | 88% | 7% |
+| YieldMax | 25 | 84% | 8% |
 | NEOS | 8 | 38% | 7% |
 | REX | 8 | 75% | 15% |
 | Defiance | 6 | 33% | 5% |
@@ -28,7 +28,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 55 | 67% | 35% |
+| range-prov-v1 | 56 | 66% | 34% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 53 | 75% | 13% |
@@ -48,6 +48,7 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-03 | AMZY | $0.0607–$0.0989 | $0.1006 above |
 | 2026-12-01 | IWMY | $0.092–$0.0977 | $0.0909 below |
 | 2026-11-30 | QQQH | $0.3924–$0.4444 | $0.3668 below |
 | 2026-11-26 | SEMY | $0.1285–$0.1389 | $0.125 below |
@@ -57,7 +58,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-11-24 | UNHW | $0.151–$0.3307 | $0.3815 above |
 | 2026-11-23 | GDXW | $0.2342–$0.6627 | $0.2081 below |
 | 2026-11-22 | AVGW | $0.0802–$0.1698 | $0.3806 above |
-| 2026-11-22 | ARMW | $0.0724–$0.2311 | $0.4674 above |
 
 ## Check it yourself
 
