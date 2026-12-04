@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**197** forecasts settled · **176** scored · **21** void (the answer was already public when it was made, so it does not count) · **275** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**203** forecasts settled · **182** scored · **21** void (the answer was already public when it was made, so it does not count) · **288** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 165 | 68% | 20% |
-| Last 30 days | 165 | 68% | 20% |
+| All time | 171 | 70% | 20% |
+| Last 30 days | 171 | 70% | 20% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
-| YieldMax | 38 | 71% | 11% |
+| YieldMax | 43 | 74% | 11% |
 | GraniteShares | 37 | 84% | 4% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
@@ -27,10 +27,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Global X | 2 | 100% | 8% |
 | First Trust | 1 | 100% | 0% |
 | Hartford | 1 | 100% | 3% |
+| Invesco | 1 | 100% | 7% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 75 | 61% | 31% |
+| range-prov-v1 | 81 | 64% | 29% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 54 | 76% | 13% |
