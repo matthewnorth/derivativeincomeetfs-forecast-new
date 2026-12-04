@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**226** forecasts settled · **205** scored · **21** void (the answer was already public when it was made, so it does not count) · **316** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**235** forecasts settled · **214** scored · **21** void (the answer was already public when it was made, so it does not count) · **321** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 194 | 70% | 21% |
-| Last 30 days | 194 | 70% | 21% |
+| All time | 203 | 70% | 21% |
+| Last 30 days | 203 | 70% | 21% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 55 | 67% | 44% |
-| YieldMax | 49 | 73% | 12% |
-| GraniteShares | 40 | 85% | 4% |
+| Roundhill | 57 | 65% | 46% |
+| YieldMax | 52 | 75% | 11% |
+| GraniteShares | 43 | 86% | 4% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 7 | 43% | 4% |
@@ -31,13 +31,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Hartford | 1 | 100% | 3% |
 | Invesco | 1 | 100% | 7% |
 | T. Rowe Price | 1 | 0% | 36% |
+| ca | 1 | 100% | 1% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 99 | 64% | 31% |
+| range-prov-v1 | 104 | 64% | 30% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 59 | 78% | 12% |
+| range-v3 (current) | 63 | 78% | 13% |
 
 ## Cut warnings
 
@@ -54,6 +55,8 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | TSYW | $0.0845–$0.1703 | $0.0519 below |
+| 2026-12-04 | PLTW | $0.0337–$0.1349 | $0.2598 above |
 | 2026-12-04 | BABW | $0.1141–$0.4089 | $0.0455 below |
 | 2026-12-04 | YQQQ | $0.0524–$0.0934 | $0.0434 below |
 | 2026-12-04 | YLDW | $0.1736–$0.2248 | $0.169 below |
@@ -62,8 +65,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-04 | TCAL | $0.2266–$0.2834 | $0.187 below |
 | 2026-12-04 | SLJY | $0.3955–$0.5638 | $0.3674 below |
 | 2026-12-04 | GDXY | $0.0648–$0.0836 | $0.0598 below |
-| 2026-12-04 | ETTY | $0.1724–$0.2805 | $0.1641 below |
-| 2026-12-04 | EHY | $0.199–$0.3194 | $0.1867 below |
 
 ## Check it yourself
 
