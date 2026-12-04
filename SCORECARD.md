@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**245** forecasts settled · **224** scored · **21** void (the answer was already public when it was made, so it does not count) · **319** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**254** forecasts settled · **233** scored · **21** void (the answer was already public when it was made, so it does not count) · **312** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 213 | 71% | 21% |
-| Last 30 days | 213 | 71% | 21% |
+| All time | 222 | 71% | 25% |
+| Last 30 days | 222 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 59 | 66% | 45% |
+| Roundhill | 68 | 66% | 57% |
 | YieldMax | 57 | 77% | 11% |
 | GraniteShares | 43 | 86% | 4% |
 | REX | 12 | 75% | 15% |
@@ -35,10 +35,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 108 | 66% | 29% |
+| range-prov-v1 | 112 | 65% | 34% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 69 | 78% | 14% |
+| range-v3 (current) | 74 | 78% | 19% |
 
 ## Cut warnings
 
@@ -55,6 +55,9 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | UNHW | $0.2277–$0.7877 | $0.0977 below |
+| 2026-12-04 | METW | $0.1034–$0.4137 | $0.0636 below |
+| 2026-12-04 | AMDW | $0.584–$2.049 | $0.3078 below |
 | 2026-12-04 | WMTI | $0.0723–$0.1872 | $0.2852 above |
 | 2026-12-04 | TSYW | $0.0845–$0.1703 | $0.0519 below |
 | 2026-12-04 | PLTW | $0.0337–$0.1349 | $0.2598 above |
@@ -62,9 +65,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-04 | YQQQ | $0.0524–$0.0934 | $0.0434 below |
 | 2026-12-04 | YLDW | $0.1736–$0.2248 | $0.169 below |
 | 2026-12-04 | WNTR | $0.2292–$0.3668 | $0.3859 above |
-| 2026-12-04 | TPRY | $0.1988–$0.2291 | $0.192 below |
-| 2026-12-04 | TCAL | $0.2266–$0.2834 | $0.187 below |
-| 2026-12-04 | SLJY | $0.3955–$0.5638 | $0.3674 below |
 
 ## Check it yourself
 
