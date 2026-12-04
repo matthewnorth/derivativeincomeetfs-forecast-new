@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**183** forecasts settled · **162** scored · **21** void (the answer was already public when it was made, so it does not count) · **256** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**189** forecasts settled · **168** scored · **21** void (the answer was already public when it was made, so it does not count) · **265** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,26 +10,26 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 151 | 70% | 21% |
-| Last 30 days | 151 | 70% | 21% |
+| All time | 157 | 68% | 21% |
+| Last 30 days | 157 | 68% | 21% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
 | GraniteShares | 37 | 84% | 4% |
-| YieldMax | 28 | 75% | 10% |
+| YieldMax | 32 | 69% | 11% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 6 | 33% | 5% |
 | Kurv | 5 | 60% | 8% |
 | Grayscale | 4 | 50% | 104% |
+| Amplify | 3 | 0% | 50% |
 | Global X | 2 | 100% | 8% |
 | First Trust | 1 | 100% | 0% |
-| Amplify | 1 | 0% | 42% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 61 | 62% | 34% |
+| range-prov-v1 | 67 | 58% | 33% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 54 | 76% | 13% |
@@ -49,16 +49,16 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | ETTY | $0.1724–$0.2805 | $0.1641 below |
+| 2026-12-04 | EHY | $0.199–$0.3194 | $0.1867 below |
+| 2026-12-04 | DRAY | $0.0818–$0.1226 | $0.0758 below |
+| 2026-12-04 | DIPS | $0.3434–$0.5194 | $0.5611 above |
+| 2026-12-04 | CVNY | $0.2686–$0.3476 | $0.3524 above |
 | 2026-12-04 | CRCO | $0.1201–$0.1467 | $0.1132 below |
 | 2026-12-03 | BRKC | $0.1783–$0.2413 | $0.2503 above |
 | 2026-12-03 | BITY | $0.4187–$0.5712 | $0.3758 below |
 | 2026-12-03 | BABO | $0.0344–$0.0542 | $0.0314 below |
 | 2026-12-03 | AMZY | $0.0607–$0.0989 | $0.1006 above |
-| 2026-12-01 | IWMY | $0.092–$0.0977 | $0.0909 below |
-| 2026-11-30 | QQQH | $0.3924–$0.4444 | $0.3668 below |
-| 2026-11-26 | SEMY | $0.1285–$0.1389 | $0.125 below |
-| 2026-11-26 | PLYY | $0.078–$0.0837 | $0.078 below |
-| 2026-11-25 | HMYY | $0.0688–$0.0736 | $0.068 below |
 
 ## Check it yourself
 
