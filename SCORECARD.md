@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**189** forecasts settled · **168** scored · **21** void (the answer was already public when it was made, so it does not count) · **265** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**197** forecasts settled · **176** scored · **21** void (the answer was already public when it was made, so it does not count) · **275** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,26 +10,27 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 157 | 68% | 21% |
-| Last 30 days | 157 | 68% | 21% |
+| All time | 165 | 68% | 20% |
+| Last 30 days | 165 | 68% | 20% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
+| YieldMax | 38 | 71% | 11% |
 | GraniteShares | 37 | 84% | 4% |
-| YieldMax | 32 | 69% | 11% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 6 | 33% | 5% |
 | Kurv | 5 | 60% | 8% |
 | Grayscale | 4 | 50% | 104% |
-| Amplify | 3 | 0% | 50% |
+| Amplify | 4 | 25% | 38% |
 | Global X | 2 | 100% | 8% |
 | First Trust | 1 | 100% | 0% |
+| Hartford | 1 | 100% | 3% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 67 | 58% | 33% |
+| range-prov-v1 | 75 | 61% | 31% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 54 | 76% | 13% |
@@ -49,6 +50,7 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | GDXY | $0.0648–$0.0836 | $0.0598 below |
 | 2026-12-04 | ETTY | $0.1724–$0.2805 | $0.1641 below |
 | 2026-12-04 | EHY | $0.199–$0.3194 | $0.1867 below |
 | 2026-12-04 | DRAY | $0.0818–$0.1226 | $0.0758 below |
@@ -58,7 +60,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-03 | BRKC | $0.1783–$0.2413 | $0.2503 above |
 | 2026-12-03 | BITY | $0.4187–$0.5712 | $0.3758 below |
 | 2026-12-03 | BABO | $0.0344–$0.0542 | $0.0314 below |
-| 2026-12-03 | AMZY | $0.0607–$0.0989 | $0.1006 above |
 
 ## Check it yourself
 
