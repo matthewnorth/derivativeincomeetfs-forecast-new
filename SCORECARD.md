@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**182** forecasts settled · **161** scored · **21** void (the answer was already public when it was made, so it does not count) · **254** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**183** forecasts settled · **162** scored · **21** void (the answer was already public when it was made, so it does not count) · **256** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 150 | 70% | 21% |
-| Last 30 days | 150 | 70% | 21% |
+| All time | 151 | 70% | 21% |
+| Last 30 days | 151 | 70% | 21% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
 | GraniteShares | 37 | 84% | 4% |
-| YieldMax | 27 | 78% | 9% |
+| YieldMax | 28 | 75% | 10% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 6 | 33% | 5% |
@@ -29,7 +29,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 60 | 63% | 34% |
+| range-prov-v1 | 61 | 62% | 34% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 54 | 76% | 13% |
@@ -49,6 +49,7 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | CRCO | $0.1201–$0.1467 | $0.1132 below |
 | 2026-12-03 | BRKC | $0.1783–$0.2413 | $0.2503 above |
 | 2026-12-03 | BITY | $0.4187–$0.5712 | $0.3758 below |
 | 2026-12-03 | BABO | $0.0344–$0.0542 | $0.0314 below |
@@ -58,7 +59,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-11-26 | SEMY | $0.1285–$0.1389 | $0.125 below |
 | 2026-11-26 | PLYY | $0.078–$0.0837 | $0.078 below |
 | 2026-11-25 | HMYY | $0.0688–$0.0736 | $0.068 below |
-| 2026-11-25 | COYY | $0.1167–$0.1302 | $0.083 below |
 
 ## Check it yourself
 
