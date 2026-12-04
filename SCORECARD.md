@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**209** forecasts settled · **188** scored · **21** void (the answer was already public when it was made, so it does not count) · **308** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**217** forecasts settled · **196** scored · **21** void (the answer was already public when it was made, so it does not count) · **311** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,21 +10,22 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 177 | 69% | 20% |
-| Last 30 days | 177 | 69% | 20% |
+| All time | 185 | 69% | 20% |
+| Last 30 days | 185 | 69% | 20% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 50 | 66% | 39% |
-| YieldMax | 45 | 76% | 11% |
+| Roundhill | 51 | 67% | 39% |
+| YieldMax | 49 | 73% | 12% |
 | GraniteShares | 37 | 84% | 4% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
-| Defiance | 6 | 33% | 5% |
+| Defiance | 7 | 43% | 4% |
 | Amplify | 6 | 33% | 30% |
 | Kurv | 5 | 60% | 8% |
 | Grayscale | 4 | 50% | 104% |
 | Global X | 2 | 100% | 8% |
+| Westwood | 2 | 50% | 3% |
 | First Trust | 1 | 100% | 0% |
 | VistaShares | 1 | 0% | 13% |
 | Hartford | 1 | 100% | 3% |
@@ -33,10 +34,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 86 | 63% | 29% |
+| range-prov-v1 | 93 | 62% | 28% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 55 | 76% | 13% |
+| range-v3 (current) | 56 | 77% | 12% |
 
 ## Cut warnings
 
@@ -53,6 +54,9 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | YQQQ | $0.0524–$0.0934 | $0.0434 below |
+| 2026-12-04 | YLDW | $0.1736–$0.2248 | $0.169 below |
+| 2026-12-04 | WNTR | $0.2292–$0.3668 | $0.3859 above |
 | 2026-12-04 | TPRY | $0.1988–$0.2291 | $0.192 below |
 | 2026-12-04 | TCAL | $0.2266–$0.2834 | $0.187 below |
 | 2026-12-04 | SLJY | $0.3955–$0.5638 | $0.3674 below |
@@ -60,9 +64,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-04 | ETTY | $0.1724–$0.2805 | $0.1641 below |
 | 2026-12-04 | EHY | $0.199–$0.3194 | $0.1867 below |
 | 2026-12-04 | DRAY | $0.0818–$0.1226 | $0.0758 below |
-| 2026-12-04 | DIPS | $0.3434–$0.5194 | $0.5611 above |
-| 2026-12-04 | CVNY | $0.2686–$0.3476 | $0.3524 above |
-| 2026-12-04 | CRCO | $0.1201–$0.1467 | $0.1132 below |
 
 ## Check it yourself
 
