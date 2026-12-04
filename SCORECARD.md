@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**203** forecasts settled · **182** scored · **21** void (the answer was already public when it was made, so it does not count) · **288** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**209** forecasts settled · **188** scored · **21** void (the answer was already public when it was made, so it does not count) · **308** still open · 5 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,31 +10,33 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 171 | 70% | 20% |
-| Last 30 days | 171 | 70% | 20% |
+| All time | 177 | 69% | 20% |
+| Last 30 days | 177 | 69% | 20% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 50 | 66% | 39% |
-| YieldMax | 43 | 74% | 11% |
+| YieldMax | 45 | 76% | 11% |
 | GraniteShares | 37 | 84% | 4% |
 | REX | 9 | 78% | 14% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 6 | 33% | 5% |
+| Amplify | 6 | 33% | 30% |
 | Kurv | 5 | 60% | 8% |
 | Grayscale | 4 | 50% | 104% |
-| Amplify | 4 | 25% | 38% |
 | Global X | 2 | 100% | 8% |
 | First Trust | 1 | 100% | 0% |
+| VistaShares | 1 | 0% | 13% |
 | Hartford | 1 | 100% | 3% |
 | Invesco | 1 | 100% | 7% |
+| T. Rowe Price | 1 | 0% | 36% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 81 | 64% | 29% |
+| range-prov-v1 | 86 | 63% | 29% |
 | range-v1 | 32 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 54 | 76% | 13% |
+| range-v3 (current) | 55 | 76% | 13% |
 
 ## Cut warnings
 
@@ -51,6 +53,9 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-04 | TPRY | $0.1988–$0.2291 | $0.192 below |
+| 2026-12-04 | TCAL | $0.2266–$0.2834 | $0.187 below |
+| 2026-12-04 | SLJY | $0.3955–$0.5638 | $0.3674 below |
 | 2026-12-04 | GDXY | $0.0648–$0.0836 | $0.0598 below |
 | 2026-12-04 | ETTY | $0.1724–$0.2805 | $0.1641 below |
 | 2026-12-04 | EHY | $0.199–$0.3194 | $0.1867 below |
@@ -58,9 +63,6 @@ Too few to judge yet: 11 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-04 | DIPS | $0.3434–$0.5194 | $0.5611 above |
 | 2026-12-04 | CVNY | $0.2686–$0.3476 | $0.3524 above |
 | 2026-12-04 | CRCO | $0.1201–$0.1467 | $0.1132 below |
-| 2026-12-03 | BRKC | $0.1783–$0.2413 | $0.2503 above |
-| 2026-12-03 | BITY | $0.4187–$0.5712 | $0.3758 below |
-| 2026-12-03 | BABO | $0.0344–$0.0542 | $0.0314 below |
 
 ## Check it yourself
 
