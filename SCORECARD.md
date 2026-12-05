@@ -2,7 +2,7 @@
 
 Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**265** forecasts settled · **244** scored · **21** void (the answer was already public when it was made, so it does not count) · **299** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**273** forecasts settled · **252** scored · **21** void (the answer was already public when it was made, so it does not count) · **291** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,37 +10,40 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 232 | 71% | 25% |
-| Last 30 days | 232 | 71% | 25% |
+| All time | 240 | 70% | 25% |
+| Last 30 days | 240 | 70% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 71 | 68% | 56% |
-| YieldMax | 58 | 76% | 11% |
+| YieldMax | 61 | 74% | 11% |
 | GraniteShares | 46 | 87% | 4% |
 | REX | 12 | 75% | 15% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 7 | 43% | 4% |
 | Amplify | 6 | 33% | 30% |
 | Kurv | 5 | 60% | 8% |
+| Grayscale | 5 | 60% | 83% |
 | First Trust | 4 | 75% | 27% |
-| Grayscale | 4 | 50% | 104% |
 | Global X | 2 | 100% | 8% |
 | Westwood | 2 | 50% | 3% |
+| iShares | 2 | 50% | 29% |
 | JPMorgan | 1 | 100% | 15% |
 | VistaShares | 1 | 0% | 13% |
+| Main Management | 1 | 100% | 1% |
 | Hartford | 1 | 100% | 3% |
 | Invesco | 1 | 100% | 7% |
 | T. Rowe Price | 1 | 0% | 36% |
-| iShares | 1 | 0% | 47% |
+| Cullen | 1 | 100% | 12% |
+| NestYield | 1 | 0% | 89% |
 | ca | 1 | 100% | 1% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 116 | 65% | 35% |
+| range-prov-v1 | 121 | 64% | 34% |
 | range-v1 | 33 | 70% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 79 | 78% | 19% |
+| range-v3 (current) | 82 | 78% | 20% |
 
 ## Cut warnings
 
@@ -57,6 +60,9 @@ Too few to judge yet: 12 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | HOOY | $0.1977–$0.2417 | $0.1973 below |
+| 2026-12-05 | GMEY | $0.2331–$0.3101 | $0.2235 below |
+| 2026-12-05 | EGGY | $0.9649–$1.1047 | $0.53 below |
 | 2026-12-05 | BALI | $0.1336–$0.2673 | $0.3489 above |
 | 2026-12-05 | AMDY | $0.2895–$0.4211 | $0.4258 above |
 | 2026-12-05 | SLVY | $0.086–$0.1236 | $0.0544 below |
@@ -64,9 +70,6 @@ Too few to judge yet: 12 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-04 | METW | $0.1034–$0.4137 | $0.0636 below |
 | 2026-12-04 | AMDW | $0.584–$2.049 | $0.3078 below |
 | 2026-12-04 | WMTI | $0.0723–$0.1872 | $0.2852 above |
-| 2026-12-04 | TSYW | $0.0845–$0.1703 | $0.0519 below |
-| 2026-12-04 | PLTW | $0.0337–$0.1349 | $0.2598 above |
-| 2026-12-04 | BABW | $0.1141–$0.4089 | $0.0455 below |
 
 ## Check it yourself
 
