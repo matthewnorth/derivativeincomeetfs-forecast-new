@@ -2,7 +2,7 @@
 
 Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**303** forecasts settled · **282** scored · **21** void (the answer was already public when it was made, so it does not count) · **261** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**305** forecasts settled · **284** scored · **21** void (the answer was already public when it was made, so it does not count) · **259** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 269 | 71% | 26% |
-| Last 30 days | 264 | 70% | 26% |
+| All time | 271 | 70% | 26% |
+| Last 30 days | 266 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -21,17 +21,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | REX | 12 | 75% | 15% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 8 | 50% | 4% |
+| Kurv | 7 | 71% | 6% |
 | Amplify | 7 | 29% | 35% |
-| Kurv | 6 | 67% | 7% |
 | First Trust | 5 | 80% | 23% |
 | Grayscale | 5 | 60% | 83% |
 | Westwood | 3 | 67% | 2% |
+| JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
 | TappAlpha | 2 | 50% | 9% |
 | iShares | 2 | 50% | 29% |
 | ca | 2 | 100% | 1% |
-| JPMorgan | 1 | 100% | 15% |
 | Main Management | 1 | 100% | 1% |
 | Hartford | 1 | 100% | 3% |
 | Invesco | 1 | 100% | 7% |
@@ -42,7 +42,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | range-prov-v1 | 143 | 65% | 33% |
-| range-v1 | 33 | 70% | 11% |
+| range-v1 | 35 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 89 | 79% | 20% |
 
@@ -61,6 +61,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | JEPQ | $0.484–$0.607 | $0.6404 above |
 | 2026-12-05 | UBEW | $0.0976–$0.3259 | $0.0717 below |
 | 2026-12-05 | GOOW | $0.2179–$0.6246 | $0.1322 below |
 | 2026-12-05 | NVIT | $0.1597–$0.1951 | $0.1393 below |
@@ -70,7 +71,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | TDAQ | $0.3715–$0.3957 | $0.352 below |
 | 2026-12-05 | OMAH | $0.223–$0.2369 | $0.2229 below |
 | 2026-12-05 | HOOY | $0.1977–$0.2417 | $0.1973 below |
-| 2026-12-05 | GMEY | $0.2331–$0.3101 | $0.2235 below |
 
 ## Check it yourself
 
