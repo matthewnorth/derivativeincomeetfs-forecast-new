@@ -2,7 +2,7 @@
 
 Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**297** forecasts settled · **276** scored · **21** void (the answer was already public when it was made, so it does not count) · **267** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**303** forecasts settled · **282** scored · **21** void (the answer was already public when it was made, so it does not count) · **261** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,19 +10,19 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 263 | 71% | 24% |
-| Last 30 days | 258 | 71% | 24% |
+| All time | 269 | 71% | 26% |
+| Last 30 days | 264 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 75 | 68% | 55% |
+| Roundhill | 79 | 67% | 58% |
 | YieldMax | 69 | 75% | 11% |
-| GraniteShares | 49 | 86% | 4% |
+| GraniteShares | 50 | 86% | 4% |
 | REX | 12 | 75% | 15% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 8 | 50% | 4% |
 | Amplify | 7 | 29% | 35% |
-| Kurv | 5 | 60% | 8% |
+| Kurv | 6 | 67% | 7% |
 | First Trust | 5 | 80% | 23% |
 | Grayscale | 5 | 60% | 83% |
 | Westwood | 3 | 67% | 2% |
@@ -41,10 +41,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 139 | 65% | 31% |
+| range-prov-v1 | 143 | 65% | 33% |
 | range-v1 | 33 | 70% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 87 | 78% | 20% |
+| range-v3 (current) | 89 | 79% | 20% |
 
 ## Cut warnings
 
@@ -61,6 +61,8 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | UBEW | $0.0976–$0.3259 | $0.0717 below |
+| 2026-12-05 | GOOW | $0.2179–$0.6246 | $0.1322 below |
 | 2026-12-05 | NVIT | $0.1597–$0.1951 | $0.1393 below |
 | 2026-12-05 | TSLW | $0.0472–$0.0939 | $0.2151 above |
 | 2026-12-05 | HOYY | $0.0511–$0.0552 | $0.049 below |
@@ -69,8 +71,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | OMAH | $0.223–$0.2369 | $0.2229 below |
 | 2026-12-05 | HOOY | $0.1977–$0.2417 | $0.1973 below |
 | 2026-12-05 | GMEY | $0.2331–$0.3101 | $0.2235 below |
-| 2026-12-05 | EGGY | $0.9649–$1.1047 | $0.53 below |
-| 2026-12-05 | BALI | $0.1336–$0.2673 | $0.3489 above |
 
 ## Check it yourself
 
