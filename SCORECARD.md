@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-04 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**289** forecasts settled · **268** scored · **21** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**296** forecasts settled · **275** scored · **21** void (the answer was already public when it was made, so it does not count) · **268** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 256 | 71% | 25% |
-| Last 30 days | 256 | 71% | 25% |
+| All time | 262 | 71% | 24% |
+| Last 30 days | 257 | 70% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 73 | 68% | 55% |
-| YieldMax | 65 | 75% | 11% |
-| GraniteShares | 48 | 85% | 4% |
+| Roundhill | 75 | 68% | 55% |
+| YieldMax | 68 | 75% | 11% |
+| GraniteShares | 49 | 86% | 4% |
 | REX | 12 | 75% | 15% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 8 | 50% | 4% |
@@ -41,10 +41,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 133 | 65% | 31% |
+| range-prov-v1 | 138 | 65% | 31% |
 | range-v1 | 33 | 70% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 86 | 78% | 20% |
+| range-v3 (current) | 87 | 78% | 20% |
 
 ## Cut warnings
 
@@ -52,15 +52,17 @@ Each gives the probability that a fund's next payout is cut by more than 20%. Sc
 
 | | Forecasts | Brier | vs the historical cut rate | Warned (≥12%) | Of those, cut | Cut rate overall |
 | --- | --- | --- | --- | --- | --- | --- |
-| All time | 12 | 0.004 | too few to judge | 1 | 0% | 0% |
-| Last 30 days | 12 | 0.004 | too few to judge | 1 | 0% | 0% |
+| All time | 13 | 0.004 | too few to judge | 1 | 0% | 0% |
+| Last 30 days | 13 | 0.004 | too few to judge | 1 | 0% | 0% |
 
-Too few to judge yet: 12 warnings settled and 0 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
+Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
 
 ## Latest misses
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | NVIT | $0.1597–$0.1951 | $0.1393 below |
+| 2026-12-05 | TSLW | $0.0472–$0.0939 | $0.2151 above |
 | 2026-12-05 | HOYY | $0.0511–$0.0552 | $0.049 below |
 | 2026-12-05 | XRPM | $0.1914–$0.2589 | $0.1497 below |
 | 2026-12-05 | TDAQ | $0.3715–$0.3957 | $0.352 below |
@@ -69,8 +71,6 @@ Too few to judge yet: 12 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | GMEY | $0.2331–$0.3101 | $0.2235 below |
 | 2026-12-05 | EGGY | $0.9649–$1.1047 | $0.53 below |
 | 2026-12-05 | BALI | $0.1336–$0.2673 | $0.3489 above |
-| 2026-12-05 | AMDY | $0.2895–$0.4211 | $0.4258 above |
-| 2026-12-05 | SLVY | $0.086–$0.1236 | $0.0544 below |
 
 ## Check it yourself
 
