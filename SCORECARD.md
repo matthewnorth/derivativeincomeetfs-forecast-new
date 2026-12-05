@@ -2,7 +2,7 @@
 
 Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**333** forecasts settled · **312** scored · **21** void (the answer was already public when it was made, so it does not count) · **231** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**335** forecasts settled · **314** scored · **21** void (the answer was already public when it was made, so it does not count) · **229** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 299 | 69% | 28% |
-| Last 30 days | 294 | 69% | 28% |
+| All time | 301 | 69% | 28% |
+| Last 30 days | 296 | 69% | 28% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 87 | 67% | 63% |
-| YieldMax | 78 | 73% | 11% |
+| YieldMax | 79 | 72% | 11% |
 | GraniteShares | 52 | 87% | 4% |
 | REX | 14 | 79% | 14% |
 | Amplify | 10 | 30% | 34% |
@@ -31,21 +31,21 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
 | TappAlpha | 2 | 50% | 9% |
+| Invesco | 2 | 50% | 11% |
 | ca | 2 | 100% | 1% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
-| Invesco | 1 | 100% | 7% |
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 160 | 63% | 35% |
+| range-prov-v1 | 161 | 63% | 35% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 99 | 78% | 23% |
+| range-v3 (current) | 100 | 77% | 23% |
 
 ## Cut warnings
 
@@ -62,6 +62,8 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | YMAX | $0.0347–$0.0425 | $0.0481 above |
+| 2026-12-05 | QQA | $0.4506–$0.505 | $0.411 below |
 | 2026-12-05 | HOOW | $0.0661–$0.4539 | $0.0634 below |
 | 2026-12-05 | MRNY | $0.63–$0.8246 | $0.5259 below |
 | 2026-12-05 | APLY | $0.0529–$0.0647 | $0.0728 above |
@@ -70,8 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | MSST | $0.0977–$0.1227 | $0.0776 below |
 | 2026-12-05 | YBIT | $0.1289–$0.1575 | $0.1229 below |
 | 2026-12-05 | SOLM | $0.1814–$0.2969 | $0.1521 below |
-| 2026-12-05 | KLIP | $0.3811–$0.4357 | $2 above |
-| 2026-12-05 | HAKY | $0.3788–$0.5046 | $0.3695 below |
 
 ## Check it yourself
 
