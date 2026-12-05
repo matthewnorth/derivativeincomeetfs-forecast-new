@@ -2,7 +2,7 @@
 
 Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**321** forecasts settled · **300** scored · **21** void (the answer was already public when it was made, so it does not count) · **243** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**325** forecasts settled · **304** scored · **21** void (the answer was already public when it was made, so it does not count) · **239** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,19 +10,19 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 287 | 70% | 26% |
-| Last 30 days | 282 | 70% | 26% |
+| All time | 291 | 69% | 27% |
+| Last 30 days | 286 | 69% | 27% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 81 | 68% | 58% |
+| Roundhill | 84 | 67% | 62% |
 | YieldMax | 74 | 74% | 11% |
 | GraniteShares | 52 | 87% | 4% |
 | REX | 14 | 79% | 14% |
 | Amplify | 9 | 22% | 37% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 8 | 50% | 4% |
-| Kurv | 7 | 71% | 6% |
+| Kurv | 8 | 75% | 8% |
 | Grayscale | 6 | 50% | 85% |
 | First Trust | 5 | 80% | 23% |
 | Westwood | 3 | 67% | 2% |
@@ -42,8 +42,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 151 | 64% | 33% |
-| range-v1 | 35 | 69% | 10% |
+| range-prov-v1 | 154 | 63% | 36% |
+| range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 97 | 78% | 21% |
 
@@ -62,6 +62,8 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | AVGW | $0.1522–$0.609 | $0.1466 below |
+| 2026-12-05 | ARMW | $0.1869–$0.7478 | $0.1306 below |
 | 2026-12-05 | MSST | $0.0977–$0.1227 | $0.0776 below |
 | 2026-12-05 | YBIT | $0.1289–$0.1575 | $0.1229 below |
 | 2026-12-05 | SOLM | $0.1814–$0.2969 | $0.1521 below |
@@ -70,8 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | ETCO | $0.0646–$0.1155 | $0.049 below |
 | 2026-12-05 | BALQ | $0.268–$0.4982 | $0.7354 above |
 | 2026-12-05 | JEPQ | $0.484–$0.607 | $0.6404 above |
-| 2026-12-05 | UBEW | $0.0976–$0.3259 | $0.0717 below |
-| 2026-12-05 | GOOW | $0.2179–$0.6246 | $0.1322 below |
 
 ## Check it yourself
 
