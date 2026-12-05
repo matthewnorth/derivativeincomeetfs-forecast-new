@@ -2,7 +2,7 @@
 
 Updated 2026-12-05 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**314** forecasts settled · **293** scored · **21** void (the answer was already public when it was made, so it does not count) · **250** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**321** forecasts settled · **300** scored · **21** void (the answer was already public when it was made, so it does not count) · **243** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 280 | 70% | 26% |
-| Last 30 days | 275 | 69% | 26% |
+| All time | 287 | 70% | 26% |
+| Last 30 days | 282 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 79 | 67% | 58% |
-| YieldMax | 72 | 76% | 11% |
-| GraniteShares | 50 | 86% | 4% |
-| REX | 13 | 77% | 15% |
+| Roundhill | 81 | 68% | 58% |
+| YieldMax | 74 | 74% | 11% |
+| GraniteShares | 52 | 87% | 4% |
+| REX | 14 | 79% | 14% |
 | Amplify | 9 | 22% | 37% |
 | NEOS | 8 | 38% | 7% |
 | Defiance | 8 | 50% | 4% |
@@ -42,10 +42,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 148 | 64% | 33% |
+| range-prov-v1 | 151 | 64% | 33% |
 | range-v1 | 35 | 69% | 10% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 93 | 77% | 21% |
+| range-v3 (current) | 97 | 78% | 21% |
 
 ## Cut warnings
 
@@ -62,6 +62,8 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-05 | MSST | $0.0977–$0.1227 | $0.0776 below |
+| 2026-12-05 | YBIT | $0.1289–$0.1575 | $0.1229 below |
 | 2026-12-05 | SOLM | $0.1814–$0.2969 | $0.1521 below |
 | 2026-12-05 | KLIP | $0.3811–$0.4357 | $2 above |
 | 2026-12-05 | HAKY | $0.3788–$0.5046 | $0.3695 below |
@@ -70,8 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | JEPQ | $0.484–$0.607 | $0.6404 above |
 | 2026-12-05 | UBEW | $0.0976–$0.3259 | $0.0717 below |
 | 2026-12-05 | GOOW | $0.2179–$0.6246 | $0.1322 below |
-| 2026-12-05 | NVIT | $0.1597–$0.1951 | $0.1393 below |
-| 2026-12-05 | TSLW | $0.0472–$0.0939 | $0.2151 above |
 
 ## Check it yourself
 
