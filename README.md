@@ -1,6 +1,6 @@
 # Forecast log: daily seals
 
-**Scorecard (updated 2026-12-05):** 271 payout forecasts settled, 70% inside their 80% range (an honest range should catch about 80%). Full results, misses included: [SCORECARD.md](SCORECARD.md)
+**Scorecard (updated 2026-12-05):** 275 payout forecasts settled, 70% inside their 80% range (an honest range should catch about 80%). Full results, misses included: [SCORECARD.md](SCORECARD.md)
 
 Every forecast is written once, before its answer exists, and never edited.
 After each New York trading day, that day's forecasts are sealed: each record's
