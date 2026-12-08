@@ -2,7 +2,7 @@
 
 Updated 2026-12-08 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**350** forecasts settled · **326** scored · **24** void (the answer was already public when it was made, so it does not count) · **240** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**353** forecasts settled · **329** scored · **24** void (the answer was already public when it was made, so it does not count) · **237** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 313 | 68% | 28% |
-| Last 30 days | 300 | 68% | 28% |
+| All time | 316 | 68% | 28% |
+| Last 30 days | 303 | 68% | 28% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 94 | 63% | 62% |
-| YieldMax | 79 | 72% | 11% |
+| YieldMax | 82 | 72% | 11% |
 | GraniteShares | 55 | 87% | 3% |
 | REX | 14 | 79% | 14% |
 | Defiance | 10 | 50% | 4% |
@@ -42,7 +42,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 168 | 61% | 35% |
+| range-prov-v1 | 171 | 61% | 35% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 105 | 76% | 22% |
@@ -62,6 +62,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-08 | MSST | $0.0719–$0.0903 | $0.071 below |
 | 2026-12-08 | GOOW | $0.0621–$0.2022 | $0.425 above |
 | 2026-12-08 | BRKW | $0.0612–$0.088 | $0.1958 above |
 | 2026-12-08 | USOY | $0.0514–$0.0571 | $0.0572 above |
@@ -71,7 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-07 | AMZW | $0.0693–$0.2508 | $0.3045 above |
 | 2026-12-05 | YMAX | $0.0347–$0.0425 | $0.0481 above |
 | 2026-12-05 | QQA | $0.4506–$0.505 | $0.411 below |
-| 2026-12-05 | HOOW | $0.0661–$0.4539 | $0.0634 below |
 
 ## Check it yourself
 
