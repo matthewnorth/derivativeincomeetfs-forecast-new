@@ -2,7 +2,7 @@
 
 Updated 2026-12-07 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**347** forecasts settled · **323** scored · **24** void (the answer was already public when it was made, so it does not count) · **241** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**349** forecasts settled · **325** scored · **24** void (the answer was already public when it was made, so it does not count) · **241** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,17 +10,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 310 | 68% | 28% |
-| Last 30 days | 297 | 68% | 28% |
+| All time | 312 | 68% | 28% |
+| Last 30 days | 299 | 68% | 28% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 92 | 64% | 62% |
+| Roundhill | 93 | 63% | 62% |
 | YieldMax | 79 | 72% | 11% |
 | GraniteShares | 55 | 87% | 3% |
 | REX | 14 | 79% | 14% |
+| Defiance | 10 | 50% | 4% |
 | Amplify | 10 | 30% | 34% |
-| Defiance | 9 | 44% | 4% |
 | NEOS | 8 | 38% | 7% |
 | Kurv | 8 | 75% | 8% |
 | Grayscale | 6 | 50% | 85% |
@@ -42,7 +42,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 165 | 62% | 35% |
+| range-prov-v1 | 167 | 62% | 35% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 105 | 76% | 22% |
@@ -62,6 +62,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-08 | BRKW | $0.0612–$0.088 | $0.1958 above |
 | 2026-12-08 | USOY | $0.0514–$0.0571 | $0.0572 above |
 | 2026-12-07 | MSFW | $0.066–$0.1899 | $0.2258 above |
 | 2026-12-07 | HOOW | $0.0333–$0.0935 | $0.2464 above |
@@ -71,7 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | QQA | $0.4506–$0.505 | $0.411 below |
 | 2026-12-05 | HOOW | $0.0661–$0.4539 | $0.0634 below |
 | 2026-12-05 | MRNY | $0.63–$0.8246 | $0.5259 below |
-| 2026-12-05 | APLY | $0.0529–$0.0647 | $0.0728 above |
 
 ## Check it yourself
 
