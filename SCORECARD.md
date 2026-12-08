@@ -2,7 +2,7 @@
 
 Updated 2026-12-07 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**340** forecasts settled · **319** scored · **21** void (the answer was already public when it was made, so it does not count) · **237** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**347** forecasts settled · **323** scored · **24** void (the answer was already public when it was made, so it does not count) · **239** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,18 +10,18 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 306 | 68% | 28% |
-| Last 30 days | 293 | 68% | 29% |
+| All time | 310 | 68% | 28% |
+| Last 30 days | 297 | 68% | 28% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 91 | 64% | 63% |
+| Roundhill | 92 | 64% | 62% |
 | YieldMax | 79 | 72% | 11% |
-| GraniteShares | 53 | 87% | 4% |
+| GraniteShares | 55 | 87% | 3% |
 | REX | 14 | 79% | 14% |
 | Amplify | 10 | 30% | 34% |
+| Defiance | 9 | 44% | 4% |
 | NEOS | 8 | 38% | 7% |
-| Defiance | 8 | 50% | 4% |
 | Kurv | 8 | 75% | 8% |
 | Grayscale | 6 | 50% | 85% |
 | First Trust | 5 | 80% | 23% |
@@ -42,10 +42,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 164 | 62% | 36% |
+| range-prov-v1 | 165 | 62% | 35% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 102 | 76% | 23% |
+| range-v3 (current) | 105 | 76% | 22% |
 
 ## Cut warnings
 
@@ -62,6 +62,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-08 | USOY | $0.0514–$0.0571 | $0.0572 above |
 | 2026-12-07 | MSFW | $0.066–$0.1899 | $0.2258 above |
 | 2026-12-07 | HOOW | $0.0333–$0.0935 | $0.2464 above |
 | 2026-12-07 | BABW | $0.0162–$0.0646 | $0.1747 above |
@@ -71,7 +72,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-05 | HOOW | $0.0661–$0.4539 | $0.0634 below |
 | 2026-12-05 | MRNY | $0.63–$0.8246 | $0.5259 below |
 | 2026-12-05 | APLY | $0.0529–$0.0647 | $0.0728 above |
-| 2026-12-05 | AVGW | $0.1522–$0.609 | $0.1466 below |
 
 ## Check it yourself
 
