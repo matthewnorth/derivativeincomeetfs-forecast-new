@@ -2,7 +2,7 @@
 
 Updated 2026-12-11 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**385** forecasts settled · **348** scored · **37** void (the answer was already public when it was made, so it does not count) · **250** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**387** forecasts settled · **350** scored · **37** void (the answer was already public when it was made, so it does not count) · **249** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 335 | 68% | 28% |
-| Last 30 days | 310 | 68% | 29% |
+| All time | 337 | 69% | 28% |
+| Last 30 days | 312 | 68% | 29% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 97 | 63% | 61% |
+| Roundhill | 98 | 63% | 60% |
 | YieldMax | 82 | 72% | 11% |
 | GraniteShares | 58 | 88% | 3% |
 | REX | 18 | 83% | 13% |
@@ -40,13 +40,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
+| ProShares | 1 | 100% | 10% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 182 | 63% | 33% |
+| range-prov-v1 | 183 | 63% | 33% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 113 | 76% | 24% |
+| range-v3 (current) | 114 | 76% | 24% |
 
 ## Cut warnings
 
