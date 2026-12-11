@@ -2,7 +2,7 @@
 
 Updated 2026-12-11 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**380** forecasts settled · **343** scored · **37** void (the answer was already public when it was made, so it does not count) · **250** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**381** forecasts settled · **344** scored · **37** void (the answer was already public when it was made, so it does not count) · **254** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 330 | 68% | 28% |
-| Last 30 days | 305 | 67% | 29% |
+| All time | 331 | 68% | 28% |
+| Last 30 days | 306 | 67% | 29% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -23,8 +23,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Defiance | 11 | 55% | 4% |
 | Amplify | 10 | 30% | 34% |
 | Kurv | 8 | 75% | 8% |
+| First Trust | 6 | 83% | 20% |
 | Grayscale | 6 | 50% | 85% |
-| First Trust | 5 | 80% | 23% |
 | Westwood | 3 | 67% | 2% |
 | iShares | 3 | 33% | 35% |
 | JPMorgan | 2 | 50% | 16% |
@@ -43,7 +43,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 178 | 62% | 34% |
+| range-prov-v1 | 179 | 62% | 34% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 112 | 76% | 25% |
