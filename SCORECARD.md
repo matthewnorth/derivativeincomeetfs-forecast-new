@@ -2,7 +2,7 @@
 
 Updated 2026-12-11 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**381** forecasts settled · **344** scored · **37** void (the answer was already public when it was made, so it does not count) · **254** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**385** forecasts settled · **348** scored · **37** void (the answer was already public when it was made, so it does not count) · **250** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,19 +10,19 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 331 | 68% | 28% |
-| Last 30 days | 306 | 67% | 29% |
+| All time | 335 | 68% | 28% |
+| Last 30 days | 310 | 68% | 29% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| Roundhill | 96 | 63% | 62% |
+| Roundhill | 97 | 63% | 61% |
 | YieldMax | 82 | 72% | 11% |
 | GraniteShares | 58 | 88% | 3% |
-| REX | 17 | 82% | 14% |
+| REX | 18 | 83% | 13% |
 | NEOS | 12 | 33% | 39% |
-| Defiance | 11 | 55% | 4% |
+| Defiance | 12 | 58% | 3% |
 | Amplify | 10 | 30% | 34% |
-| Kurv | 8 | 75% | 8% |
+| Kurv | 9 | 78% | 7% |
 | First Trust | 6 | 83% | 20% |
 | Grayscale | 6 | 50% | 85% |
 | Westwood | 3 | 67% | 2% |
@@ -43,10 +43,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 179 | 62% | 34% |
+| range-prov-v1 | 182 | 63% | 33% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 112 | 76% | 25% |
+| range-v3 (current) | 113 | 76% | 24% |
 
 ## Cut warnings
 
