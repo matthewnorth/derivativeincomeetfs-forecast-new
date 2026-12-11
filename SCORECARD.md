@@ -2,7 +2,7 @@
 
 Updated 2026-12-10 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**376** forecasts settled · **340** scored · **36** void (the answer was already public when it was made, so it does not count) · **249** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**377** forecasts settled · **341** scored · **36** void (the answer was already public when it was made, so it does not count) · **248** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 327 | 68% | 28% |
-| Last 30 days | 311 | 67% | 29% |
+| All time | 328 | 68% | 28% |
+| Last 30 days | 312 | 67% | 29% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -33,6 +33,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | TappAlpha | 2 | 50% | 9% |
 | Invesco | 2 | 50% | 11% |
 | ca | 2 | 100% | 1% |
+| State Street | 1 | 100% | 14% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
@@ -42,7 +43,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 175 | 61% | 35% |
+| range-prov-v1 | 176 | 61% | 34% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 112 | 76% | 25% |
