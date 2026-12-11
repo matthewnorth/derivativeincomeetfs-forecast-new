@@ -2,7 +2,7 @@
 
 Updated 2026-12-11 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**387** forecasts settled · **350** scored · **37** void (the answer was already public when it was made, so it does not count) · **249** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**388** forecasts settled · **351** scored · **37** void (the answer was already public when it was made, so it does not count) · **249** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 337 | 69% | 28% |
-| Last 30 days | 312 | 68% | 29% |
+| All time | 338 | 69% | 27% |
+| Last 30 days | 313 | 68% | 29% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -29,11 +29,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | iShares | 3 | 33% | 35% |
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
+| State Street | 2 | 100% | 13% |
 | VistaShares | 2 | 0% | 8% |
 | TappAlpha | 2 | 50% | 9% |
 | Invesco | 2 | 50% | 11% |
 | ca | 2 | 100% | 1% |
-| State Street | 1 | 100% | 14% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
@@ -44,7 +44,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 183 | 63% | 33% |
+| range-prov-v1 | 184 | 63% | 33% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 114 | 76% | 24% |
