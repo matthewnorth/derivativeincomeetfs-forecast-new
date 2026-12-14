@@ -2,7 +2,7 @@
 
 Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**422** forecasts settled · **385** scored · **37** void (the answer was already public when it was made, so it does not count) · **265** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**425** forecasts settled · **388** scored · **37** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,17 +10,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 372 | 70% | 26% |
-| Last 30 days | 341 | 70% | 26% |
+| All time | 375 | 70% | 26% |
+| Last 30 days | 344 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 116 | 76% | 11% |
+| YieldMax | 117 | 76% | 11% |
 | Roundhill | 98 | 63% | 60% |
-| GraniteShares | 58 | 88% | 3% |
+| GraniteShares | 59 | 86% | 3% |
 | REX | 18 | 83% | 13% |
+| Defiance | 13 | 62% | 3% |
 | NEOS | 12 | 33% | 39% |
-| Defiance | 12 | 58% | 3% |
 | Amplify | 10 | 30% | 34% |
 | Kurv | 9 | 78% | 7% |
 | First Trust | 6 | 83% | 20% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 213 | 66% | 30% |
+| range-prov-v1 | 214 | 66% | 30% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 119 | 76% | 24% |
+| range-v3 (current) | 121 | 76% | 24% |
 
 ## Cut warnings
 
@@ -64,6 +64,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
 | 2026-12-14 | XYZY | $0.209–$0.3068 | $0.1665 below |
 | 2026-12-14 | MSTY | $0.0912–$0.1278 | $0.0841 below |
 | 2026-12-14 | MARO | $0.0256–$0.0314 | $0.0204 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-09 | TLTI | $0.2147–$0.2299 | $0.0497 below |
 | 2026-12-09 | BNDI | $0.2108–$0.2238 | $0.1542 below |
 | 2026-12-09 | TOPW | $0.0661–$0.1531 | $0.2768 above |
-| 2026-12-08 | MSST | $0.0719–$0.0903 | $0.071 below |
 
 ## Check it yourself
 
