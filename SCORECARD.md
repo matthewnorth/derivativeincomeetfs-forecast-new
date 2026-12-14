@@ -2,7 +2,7 @@
 
 Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**392** forecasts settled · **355** scored · **37** void (the answer was already public when it was made, so it does not count) · **277** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**398** forecasts settled · **361** scored · **37** void (the answer was already public when it was made, so it does not count) · **287** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 342 | 69% | 27% |
-| Last 30 days | 311 | 68% | 28% |
+| All time | 348 | 69% | 27% |
+| Last 30 days | 317 | 68% | 27% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | Roundhill | 98 | 63% | 60% |
-| YieldMax | 86 | 73% | 11% |
+| YieldMax | 92 | 73% | 11% |
 | GraniteShares | 58 | 88% | 3% |
 | REX | 18 | 83% | 13% |
 | NEOS | 12 | 33% | 39% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 188 | 64% | 33% |
+| range-prov-v1 | 191 | 64% | 32% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 114 | 76% | 24% |
+| range-v3 (current) | 117 | 76% | 24% |
 
 ## Cut warnings
 
@@ -64,6 +64,8 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-14 | AIYY | $0.036–$0.0487 | $0.0326 below |
+| 2026-12-14 | GMEY | $0.1785–$0.2375 | $0.153 below |
 | 2026-12-09 | CSHI | $0.1994–$0.2117 | $0.1582 below |
 | 2026-12-09 | TLTI | $0.2147–$0.2299 | $0.0497 below |
 | 2026-12-09 | BNDI | $0.2108–$0.2238 | $0.1542 below |
@@ -72,8 +74,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-08 | GOOW | $0.0621–$0.2022 | $0.425 above |
 | 2026-12-08 | BRKW | $0.0612–$0.088 | $0.1958 above |
 | 2026-12-08 | USOY | $0.0514–$0.0571 | $0.0572 above |
-| 2026-12-07 | MSFW | $0.066–$0.1899 | $0.2258 above |
-| 2026-12-07 | HOOW | $0.0333–$0.0935 | $0.2464 above |
 
 ## Check it yourself
 
