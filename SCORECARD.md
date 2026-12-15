@@ -2,7 +2,7 @@
 
 Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**425** forecasts settled · **388** scored · **37** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**429** forecasts settled · **391** scored · **38** void (the answer was already public when it was made, so it does not count) · **266** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 375 | 70% | 26% |
-| Last 30 days | 344 | 70% | 26% |
+| All time | 378 | 70% | 26% |
+| Last 30 days | 347 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -25,13 +25,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Kurv | 9 | 78% | 7% |
 | First Trust | 6 | 83% | 20% |
 | Grayscale | 6 | 50% | 85% |
+| State Street | 4 | 100% | 21% |
 | Westwood | 3 | 67% | 2% |
+| TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
-| State Street | 2 | 100% | 13% |
 | VistaShares | 2 | 0% | 8% |
-| TappAlpha | 2 | 50% | 9% |
 | Invesco | 2 | 50% | 11% |
 | ca | 2 | 100% | 1% |
 | Main Management | 1 | 100% | 1% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 214 | 66% | 30% |
+| range-prov-v1 | 216 | 67% | 30% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 121 | 76% | 24% |
+| range-v3 (current) | 122 | 75% | 23% |
 
 ## Cut warnings
 
@@ -64,6 +64,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
 | 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
 | 2026-12-14 | XYZY | $0.209–$0.3068 | $0.1665 below |
 | 2026-12-14 | MSTY | $0.0912–$0.1278 | $0.0841 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-09 | CSHI | $0.1994–$0.2117 | $0.1582 below |
 | 2026-12-09 | TLTI | $0.2147–$0.2299 | $0.0497 below |
 | 2026-12-09 | BNDI | $0.2108–$0.2238 | $0.1542 below |
-| 2026-12-09 | TOPW | $0.0661–$0.1531 | $0.2768 above |
 
 ## Check it yourself
 
