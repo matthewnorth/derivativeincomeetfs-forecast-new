@@ -2,7 +2,7 @@
 
 Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**435** forecasts settled · **397** scored · **38** void (the answer was already public when it was made, so it does not count) · **277** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**441** forecasts settled · **403** scored · **38** void (the answer was already public when it was made, so it does not count) · **277** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 384 | 70% | 25% |
-| Last 30 days | 353 | 69% | 26% |
+| All time | 389 | 70% | 25% |
+| Last 30 days | 358 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 120 | 75% | 11% |
+| YieldMax | 125 | 76% | 11% |
 | Roundhill | 98 | 63% | 60% |
 | GraniteShares | 60 | 85% | 3% |
 | REX | 18 | 83% | 13% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 221 | 66% | 29% |
+| range-prov-v1 | 225 | 67% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 123 | 76% | 23% |
+| range-v3 (current) | 124 | 76% | 23% |
 
 ## Cut warnings
 
@@ -55,10 +55,10 @@ Each gives the probability that a fund's next payout is cut by more than 20%. Sc
 
 | | Forecasts | Brier | vs the historical cut rate | Warned (≥12%) | Of those, cut | Cut rate overall |
 | --- | --- | --- | --- | --- | --- | --- |
-| All time | 13 | 0.004 | too few to judge | 1 | 0% | 0% |
-| Last 30 days | 5 | 0.003 | too few to judge | 0 | – | 0% |
+| All time | 14 | 0.005 | too few to judge | 2 | 0% | 0% |
+| Last 30 days | 6 | 0.005 | too few to judge | 1 | 0% | 0% |
 
-Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
+Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
 
 ## Latest misses
 
