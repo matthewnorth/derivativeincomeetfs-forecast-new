@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**457** forecasts settled · **419** scored · **38** void (the answer was already public when it was made, so it does not count) · **268** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**460** forecasts settled · **422** scored · **38** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,16 +10,16 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 405 | 70% | 25% |
-| Last 30 days | 329 | 69% | 25% |
+| All time | 408 | 70% | 25% |
+| Last 30 days | 332 | 69% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 130 | 75% | 11% |
 | Roundhill | 104 | 64% | 61% |
 | GraniteShares | 64 | 84% | 3% |
-| REX | 18 | 83% | 13% |
-| Defiance | 14 | 64% | 3% |
+| REX | 20 | 85% | 13% |
+| Defiance | 15 | 60% | 4% |
 | NEOS | 12 | 33% | 39% |
 | Kurv | 10 | 80% | 7% |
 | Amplify | 10 | 30% | 34% |
@@ -47,7 +47,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 236 | 67% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 129 | 75% | 24% |
+| range-v3 (current) | 132 | 75% | 24% |
 
 ## Cut warnings
 
@@ -64,6 +64,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
 | 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
 | 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
 | 2026-12-15 | YBIT | $0.104–$0.127 | $0.0908 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | TLA | $0.3478–$0.3806 | $0.386 above |
 | 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
 | 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
-| 2026-12-14 | XYZY | $0.209–$0.3068 | $0.1665 below |
 
 ## Check it yourself
 
