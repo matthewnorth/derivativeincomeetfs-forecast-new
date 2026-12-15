@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**447** forecasts settled · **409** scored · **38** void (the answer was already public when it was made, so it does not count) · **278** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**457** forecasts settled · **419** scored · **38** void (the answer was already public when it was made, so it does not count) · **268** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,16 +10,16 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 395 | 70% | 25% |
-| Last 30 days | 364 | 70% | 25% |
+| All time | 405 | 70% | 25% |
+| Last 30 days | 329 | 69% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 130 | 75% | 11% |
-| Roundhill | 99 | 64% | 60% |
-| GraniteShares | 60 | 85% | 3% |
+| Roundhill | 104 | 64% | 61% |
+| GraniteShares | 64 | 84% | 3% |
 | REX | 18 | 83% | 13% |
-| Defiance | 13 | 62% | 3% |
+| Defiance | 14 | 64% | 3% |
 | NEOS | 12 | 33% | 39% |
 | Kurv | 10 | 80% | 7% |
 | Amplify | 10 | 30% | 34% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 231 | 67% | 29% |
+| range-prov-v1 | 236 | 67% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 124 | 76% | 23% |
+| range-v3 (current) | 129 | 75% | 24% |
 
 ## Cut warnings
 
@@ -64,6 +64,8 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
+| 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
 | 2026-12-15 | YBIT | $0.104–$0.127 | $0.0908 below |
 | 2026-12-15 | SNOY | $0.0638–$0.1098 | $0.1106 above |
 | 2026-12-15 | DIPS | $0.4703–$0.7115 | $0.7784 above |
@@ -72,8 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
 | 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
 | 2026-12-14 | XYZY | $0.209–$0.3068 | $0.1665 below |
-| 2026-12-14 | MSTY | $0.0912–$0.1278 | $0.0841 below |
-| 2026-12-14 | MARO | $0.0256–$0.0314 | $0.0204 below |
 
 ## Check it yourself
 
