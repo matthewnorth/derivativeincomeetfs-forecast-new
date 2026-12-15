@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**466** forecasts settled · **428** scored · **38** void (the answer was already public when it was made, so it does not count) · **263** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**467** forecasts settled · **429** scored · **38** void (the answer was already public when it was made, so it does not count) · **262** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 414 | 71% | 25% |
-| Last 30 days | 338 | 70% | 25% |
+| All time | 415 | 70% | 25% |
+| Last 30 days | 339 | 69% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 130 | 75% | 11% |
 | Roundhill | 104 | 64% | 61% |
-| GraniteShares | 65 | 85% | 3% |
+| GraniteShares | 66 | 83% | 5% |
 | REX | 20 | 85% | 13% |
 | Defiance | 15 | 60% | 4% |
 | NEOS | 12 | 33% | 39% |
@@ -44,7 +44,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 242 | 68% | 28% |
+| range-prov-v1 | 243 | 67% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 132 | 75% | 24% |
@@ -64,6 +64,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
 | 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
 | 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
 | 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | DIPS | $0.4703–$0.7115 | $0.7784 above |
 | 2026-12-15 | CONY | $0.1287–$0.1573 | $0.1185 below |
 | 2026-12-15 | TLA | $0.3478–$0.3806 | $0.386 above |
-| 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
 
 ## Check it yourself
 
