@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**467** forecasts settled · **429** scored · **38** void (the answer was already public when it was made, so it does not count) · **262** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**470** forecasts settled · **432** scored · **38** void (the answer was already public when it was made, so it does not count) · **259** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 415 | 70% | 25% |
-| Last 30 days | 339 | 69% | 25% |
+| All time | 418 | 70% | 25% |
+| Last 30 days | 342 | 69% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 130 | 75% | 11% |
+| YieldMax | 132 | 75% | 11% |
 | Roundhill | 104 | 64% | 61% |
-| GraniteShares | 66 | 83% | 5% |
+| GraniteShares | 67 | 84% | 5% |
 | REX | 20 | 85% | 13% |
 | Defiance | 15 | 60% | 4% |
 | NEOS | 12 | 33% | 39% |
@@ -44,7 +44,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 243 | 67% | 29% |
+| range-prov-v1 | 246 | 67% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 132 | 75% | 24% |
@@ -64,6 +64,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
 | 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
 | 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
 | 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | SNOY | $0.0638–$0.1098 | $0.1106 above |
 | 2026-12-15 | DIPS | $0.4703–$0.7115 | $0.7784 above |
 | 2026-12-15 | CONY | $0.1287–$0.1573 | $0.1185 below |
-| 2026-12-15 | TLA | $0.3478–$0.3806 | $0.386 above |
 
 ## Check it yourself
 
