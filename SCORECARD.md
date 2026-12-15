@@ -2,7 +2,7 @@
 
 Updated 2026-12-14 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**429** forecasts settled · **391** scored · **38** void (the answer was already public when it was made, so it does not count) · **266** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**430** forecasts settled · **392** scored · **38** void (the answer was already public when it was made, so it does not count) · **276** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 378 | 70% | 26% |
-| Last 30 days | 347 | 70% | 26% |
+| All time | 379 | 70% | 26% |
+| Last 30 days | 348 | 70% | 26% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 117 | 76% | 11% |
 | Roundhill | 98 | 63% | 60% |
-| GraniteShares | 59 | 86% | 3% |
+| GraniteShares | 60 | 85% | 3% |
 | REX | 18 | 83% | 13% |
 | Defiance | 13 | 62% | 3% |
 | NEOS | 12 | 33% | 39% |
@@ -44,7 +44,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 216 | 67% | 30% |
+| range-prov-v1 | 217 | 66% | 30% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 122 | 75% | 23% |
@@ -64,6 +64,7 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | TLA | $0.3478–$0.3806 | $0.386 above |
 | 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
 | 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
 | 2026-12-14 | XYZY | $0.209–$0.3068 | $0.1665 below |
@@ -73,7 +74,6 @@ Too few to judge yet: 13 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-14 | GMEY | $0.1785–$0.2375 | $0.153 below |
 | 2026-12-09 | CSHI | $0.1994–$0.2117 | $0.1582 below |
 | 2026-12-09 | TLTI | $0.2147–$0.2299 | $0.0497 below |
-| 2026-12-09 | BNDI | $0.2108–$0.2238 | $0.1542 below |
 
 ## Check it yourself
 
