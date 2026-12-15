@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**470** forecasts settled · **432** scored · **38** void (the answer was already public when it was made, so it does not count) · **259** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**474** forecasts settled · **436** scored · **38** void (the answer was already public when it was made, so it does not count) · **255** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 418 | 70% | 25% |
-| Last 30 days | 342 | 69% | 25% |
+| All time | 422 | 70% | 25% |
+| Last 30 days | 346 | 69% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 132 | 75% | 11% |
-| Roundhill | 104 | 64% | 61% |
+| YieldMax | 135 | 75% | 11% |
+| Roundhill | 105 | 65% | 60% |
 | GraniteShares | 67 | 84% | 5% |
 | REX | 20 | 85% | 13% |
 | Defiance | 15 | 60% | 4% |
@@ -44,10 +44,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 246 | 67% | 28% |
+| range-prov-v1 | 249 | 68% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 132 | 75% | 24% |
+| range-v3 (current) | 133 | 74% | 24% |
 
 ## Cut warnings
 
@@ -64,6 +64,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | APLY | $0.0555–$0.086 | $0.0519 below |
 | 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
 | 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
 | 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
@@ -73,7 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | YBIT | $0.104–$0.127 | $0.0908 below |
 | 2026-12-15 | SNOY | $0.0638–$0.1098 | $0.1106 above |
 | 2026-12-15 | DIPS | $0.4703–$0.7115 | $0.7784 above |
-| 2026-12-15 | CONY | $0.1287–$0.1573 | $0.1185 below |
 
 ## Check it yourself
 
