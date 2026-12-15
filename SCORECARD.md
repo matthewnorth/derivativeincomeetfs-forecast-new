@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**460** forecasts settled · **422** scored · **38** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**466** forecasts settled · **428** scored · **38** void (the answer was already public when it was made, so it does not count) · **263** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,25 +10,26 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 408 | 70% | 25% |
-| Last 30 days | 332 | 69% | 25% |
+| All time | 414 | 71% | 25% |
+| Last 30 days | 338 | 70% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 130 | 75% | 11% |
 | Roundhill | 104 | 64% | 61% |
-| GraniteShares | 64 | 84% | 3% |
+| GraniteShares | 65 | 85% | 3% |
 | REX | 20 | 85% | 13% |
 | Defiance | 15 | 60% | 4% |
 | NEOS | 12 | 33% | 39% |
-| Kurv | 10 | 80% | 7% |
+| Kurv | 12 | 83% | 6% |
 | Amplify | 10 | 30% | 34% |
 | First Trust | 7 | 86% | 17% |
 | Grayscale | 6 | 50% | 85% |
-| State Street | 4 | 100% | 21% |
+| State Street | 5 | 100% | 17% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
+| ProShares | 3 | 67% | 29% |
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
@@ -40,11 +41,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
-| ProShares | 1 | 100% | 10% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 236 | 67% | 29% |
+| range-prov-v1 | 242 | 68% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 132 | 75% | 24% |
@@ -64,6 +64,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
 | 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
 | 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
 | 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
@@ -73,7 +74,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | CONY | $0.1287–$0.1573 | $0.1185 below |
 | 2026-12-15 | TLA | $0.3478–$0.3806 | $0.386 above |
 | 2026-12-14 | TSPY | $0.2881–$0.3059 | $0.285 below |
-| 2026-12-14 | XBTY | $0.0246–$0.0265 | $0.027 above |
 
 ## Check it yourself
 
