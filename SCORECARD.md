@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**506** forecasts settled · **468** scored · **38** void (the answer was already public when it was made, so it does not count) · **256** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**510** forecasts settled · **471** scored · **39** void (the answer was already public when it was made, so it does not count) · **256** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 454 | 71% | 25% |
-| Last 30 days | 378 | 71% | 25% |
+| All time | 457 | 72% | 25% |
+| Last 30 days | 381 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -24,8 +24,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | NEOS | 12 | 33% | 39% |
 | First Trust | 10 | 80% | 20% |
 | Amplify | 10 | 30% | 34% |
+| State Street | 8 | 100% | 21% |
 | Grayscale | 7 | 57% | 76% |
-| State Street | 6 | 100% | 17% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
@@ -33,19 +33,19 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
+| Columbia | 2 | 100% | 4% |
 | Invesco | 2 | 50% | 11% |
 | ca | 2 | 100% | 1% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
-| Columbia | 1 | 100% | 5% |
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 270 | 69% | 29% |
+| range-prov-v1 | 273 | 69% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 144 | 76% | 23% |
