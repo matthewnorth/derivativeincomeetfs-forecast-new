@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**489** forecasts settled · **451** scored · **38** void (the answer was already public when it was made, so it does not count) · **249** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**494** forecasts settled · **456** scored · **38** void (the answer was already public when it was made, so it does not count) · **254** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,22 +10,22 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 437 | 71% | 25% |
-| Last 30 days | 361 | 71% | 25% |
+| All time | 442 | 71% | 25% |
+| Last 30 days | 366 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 136 | 75% | 11% |
 | Roundhill | 112 | 67% | 59% |
-| GraniteShares | 70 | 84% | 4% |
-| REX | 22 | 86% | 13% |
+| GraniteShares | 71 | 83% | 6% |
+| REX | 23 | 87% | 13% |
 | Defiance | 15 | 60% | 4% |
-| Kurv | 14 | 86% | 6% |
+| Kurv | 15 | 87% | 5% |
 | NEOS | 12 | 33% | 39% |
 | Amplify | 10 | 30% | 34% |
 | First Trust | 7 | 86% | 17% |
+| State Street | 6 | 100% | 17% |
 | Grayscale | 6 | 50% | 85% |
-| State Street | 5 | 100% | 17% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
@@ -38,16 +38,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
+| Columbia | 1 | 100% | 5% |
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 258 | 69% | 28% |
+| range-prov-v1 | 262 | 69% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 139 | 76% | 23% |
+| range-v3 (current) | 140 | 76% | 23% |
 
 ## Cut warnings
 
@@ -64,6 +65,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-15 | MSR | $0.4905–$0.5995 | $0.218 below |
 | 2026-12-15 | APLY | $0.0555–$0.086 | $0.0519 below |
 | 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
 | 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
@@ -73,7 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
 | 2026-12-15 | YBIT | $0.104–$0.127 | $0.0908 below |
 | 2026-12-15 | SNOY | $0.0638–$0.1098 | $0.1106 above |
-| 2026-12-15 | DIPS | $0.4703–$0.7115 | $0.7784 above |
 
 ## Check it yourself
 
