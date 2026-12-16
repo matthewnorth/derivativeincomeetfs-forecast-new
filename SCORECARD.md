@@ -2,7 +2,7 @@
 
 Updated 2026-12-16 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**519** forecasts settled · **480** scored · **39** void (the answer was already public when it was made, so it does not count) · **251** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**524** forecasts settled · **485** scored · **39** void (the answer was already public when it was made, so it does not count) · **259** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,16 +10,16 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 466 | 72% | 25% |
-| Last 30 days | 390 | 72% | 25% |
+| All time | 471 | 72% | 25% |
+| Last 30 days | 395 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 136 | 75% | 11% |
+| YieldMax | 138 | 75% | 11% |
 | Roundhill | 121 | 68% | 59% |
 | GraniteShares | 77 | 83% | 6% |
-| REX | 23 | 87% | 13% |
-| Defiance | 16 | 63% | 4% |
+| REX | 24 | 88% | 12% |
+| Defiance | 18 | 61% | 4% |
 | Kurv | 15 | 87% | 5% |
 | NEOS | 12 | 33% | 39% |
 | First Trust | 10 | 80% | 20% |
@@ -45,10 +45,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 278 | 70% | 29% |
+| range-prov-v1 | 281 | 69% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 148 | 76% | 22% |
+| range-v3 (current) | 150 | 77% | 22% |
 
 ## Cut warnings
 
@@ -65,6 +65,8 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-16 | WDTE | $0.1442–$0.1532 | $0.1404 below |
+| 2026-12-16 | TEST | $0.1776–$0.217 | $0.1687 below |
 | 2026-12-16 | TSYY | $0.1444–$0.1566 | $0.157 above |
 | 2026-12-16 | COIW | $0.0371–$0.1039 | $0.0332 below |
 | 2026-12-16 | AAPW | $0.1645–$0.4688 | $0.1384 below |
@@ -73,8 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | APLY | $0.0555–$0.086 | $0.0519 below |
 | 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
 | 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
-| 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
-| 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
 
 ## Check it yourself
 
