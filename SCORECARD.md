@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-16 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**510** forecasts settled · **471** scored · **39** void (the answer was already public when it was made, so it does not count) · **256** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**511** forecasts settled · **472** scored · **39** void (the answer was already public when it was made, so it does not count) · **255** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 457 | 72% | 25% |
-| Last 30 days | 381 | 71% | 25% |
+| All time | 458 | 72% | 25% |
+| Last 30 days | 382 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -24,7 +24,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | NEOS | 12 | 33% | 39% |
 | First Trust | 10 | 80% | 20% |
 | Amplify | 10 | 30% | 34% |
-| State Street | 8 | 100% | 21% |
+| State Street | 9 | 100% | 20% |
 | Grayscale | 7 | 57% | 76% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 273 | 69% | 29% |
+| range-prov-v1 | 274 | 69% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 144 | 76% | 23% |
