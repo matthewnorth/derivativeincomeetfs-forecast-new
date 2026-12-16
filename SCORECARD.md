@@ -2,7 +2,7 @@
 
 Updated 2026-12-16 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**527** forecasts settled · **488** scored · **39** void (the answer was already public when it was made, so it does not count) · **263** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**531** forecasts settled · **492** scored · **39** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,18 +10,18 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 474 | 72% | 25% |
-| Last 30 days | 398 | 71% | 25% |
+| All time | 478 | 72% | 25% |
+| Last 30 days | 402 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 139 | 74% | 11% |
 | Roundhill | 121 | 68% | 59% |
-| GraniteShares | 77 | 83% | 6% |
+| GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
 | Defiance | 20 | 65% | 3% |
+| NEOS | 15 | 33% | 34% |
 | Kurv | 15 | 87% | 5% |
-| NEOS | 12 | 33% | 39% |
 | First Trust | 10 | 80% | 20% |
 | Amplify | 10 | 30% | 34% |
 | State Street | 9 | 100% | 20% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 284 | 69% | 29% |
+| range-prov-v1 | 288 | 69% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 150 | 77% | 22% |
@@ -65,6 +65,9 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-16 | NEHI | $0.5214–$0.5791 | $0.4428 below |
+| 2026-12-16 | IAUI | $0.4335–$0.4604 | $0.4233 below |
+| 2026-12-16 | PLA | $0.3753–$0.4587 | $0.492 above |
 | 2026-12-16 | NVIT | $0.1475–$0.1803 | $0.1393 below |
 | 2026-12-16 | WDTE | $0.1442–$0.1532 | $0.1404 below |
 | 2026-12-16 | TEST | $0.1776–$0.217 | $0.1687 below |
@@ -72,9 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-16 | COIW | $0.0371–$0.1039 | $0.0332 below |
 | 2026-12-16 | AAPW | $0.1645–$0.4688 | $0.1384 below |
 | 2026-12-16 | EIPI | $0.1212–$0.1288 | $0.6896 above |
-| 2026-12-15 | MSR | $0.4905–$0.5995 | $0.218 below |
-| 2026-12-15 | APLY | $0.0555–$0.086 | $0.0519 below |
-| 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
 
 ## Check it yourself
 
