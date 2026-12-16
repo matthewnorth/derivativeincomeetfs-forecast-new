@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**495** forecasts settled · **457** scored · **38** void (the answer was already public when it was made, so it does not count) · **258** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**499** forecasts settled · **461** scored · **38** void (the answer was already public when it was made, so it does not count) · **263** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,22 +10,22 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 443 | 72% | 25% |
-| Last 30 days | 367 | 71% | 25% |
+| All time | 447 | 71% | 25% |
+| Last 30 days | 371 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 136 | 75% | 11% |
-| Roundhill | 112 | 67% | 59% |
+| Roundhill | 113 | 66% | 59% |
 | GraniteShares | 71 | 83% | 6% |
 | REX | 23 | 87% | 13% |
 | Defiance | 15 | 60% | 4% |
 | Kurv | 15 | 87% | 5% |
 | NEOS | 12 | 33% | 39% |
+| First Trust | 10 | 80% | 20% |
 | Amplify | 10 | 30% | 34% |
-| First Trust | 8 | 88% | 15% |
+| Grayscale | 7 | 57% | 76% |
 | State Street | 6 | 100% | 17% |
-| Grayscale | 6 | 50% | 85% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 263 | 69% | 28% |
+| range-prov-v1 | 267 | 69% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 140 | 76% | 23% |
@@ -65,6 +65,8 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-16 | AAPW | $0.1645–$0.4688 | $0.1384 below |
+| 2026-12-16 | EIPI | $0.1212–$0.1288 | $0.6896 above |
 | 2026-12-15 | MSR | $0.4905–$0.5995 | $0.218 below |
 | 2026-12-15 | APLY | $0.0555–$0.086 | $0.0519 below |
 | 2026-12-15 | CRSH | $0.1296–$0.1584 | $0.1621 above |
@@ -73,8 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
 | 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
 | 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
-| 2026-12-15 | YBIT | $0.104–$0.127 | $0.0908 below |
-| 2026-12-15 | SNOY | $0.0638–$0.1098 | $0.1106 above |
 
 ## Check it yourself
 
