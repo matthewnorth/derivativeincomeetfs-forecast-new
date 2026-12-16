@@ -2,7 +2,7 @@
 
 Updated 2026-12-15 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**499** forecasts settled · **461** scored · **38** void (the answer was already public when it was made, so it does not count) · **263** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**506** forecasts settled · **468** scored · **38** void (the answer was already public when it was made, so it does not count) · **256** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 447 | 71% | 25% |
-| Last 30 days | 371 | 71% | 25% |
+| All time | 454 | 71% | 25% |
+| Last 30 days | 378 | 71% | 25% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 136 | 75% | 11% |
-| Roundhill | 113 | 66% | 59% |
-| GraniteShares | 71 | 83% | 6% |
+| Roundhill | 117 | 67% | 59% |
+| GraniteShares | 74 | 82% | 6% |
 | REX | 23 | 87% | 13% |
 | Defiance | 15 | 60% | 4% |
 | Kurv | 15 | 87% | 5% |
@@ -45,10 +45,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 267 | 69% | 29% |
+| range-prov-v1 | 270 | 69% | 29% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 140 | 76% | 23% |
+| range-v3 (current) | 144 | 76% | 23% |
 
 ## Cut warnings
 
@@ -65,6 +65,8 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-16 | TSYY | $0.1444–$0.1566 | $0.157 above |
+| 2026-12-16 | COIW | $0.0371–$0.1039 | $0.0332 below |
 | 2026-12-16 | AAPW | $0.1645–$0.4688 | $0.1384 below |
 | 2026-12-16 | EIPI | $0.1212–$0.1288 | $0.6896 above |
 | 2026-12-15 | MSR | $0.4905–$0.5995 | $0.218 below |
@@ -73,8 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-15 | SCA | $0.7083–$0.8657 | $0.43 below |
 | 2026-12-15 | IQQQ | $0.1515–$0.4545 | $0.731 above |
 | 2026-12-15 | USOY | $0.0518–$0.0573 | $0.049 below |
-| 2026-12-15 | MSFW | $0.1364–$0.4109 | $0.0716 below |
-| 2026-12-15 | HOYY | $0.0435–$0.047 | $0.048 above |
 
 ## Check it yourself
 
