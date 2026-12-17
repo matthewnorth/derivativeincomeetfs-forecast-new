@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**558** forecasts settled · **519** scored · **39** void (the answer was already public when it was made, so it does not count) · **302** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**564** forecasts settled · **525** scored · **39** void (the answer was already public when it was made, so it does not count) · **296** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 501 | 72% | 24% |
-| Last 30 days | 424 | 71% | 24% |
+| All time | 507 | 72% | 24% |
+| Last 30 days | 430 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 149 | 75% | 11% |
+| YieldMax | 155 | 75% | 11% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -45,10 +45,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 304 | 69% | 28% |
+| range-prov-v1 | 309 | 70% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 157 | 76% | 22% |
+| range-v3 (current) | 158 | 76% | 21% |
 
 ## Cut warnings
 
@@ -65,6 +65,7 @@ Too few to judge yet: 18 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-17 | GDXY | $0.0647–$0.0835 | $0.0621 below |
 | 2026-12-17 | XOMO | $0.0439–$0.0543 | $0.0357 below |
 | 2026-12-17 | SPYI | $0.4955–$0.5261 | $0.4866 below |
 | 2026-12-17 | BTCI | $0.5163–$0.5548 | $0.3878 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 18 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-16 | NEHI | $0.5214–$0.5791 | $0.4428 below |
 | 2026-12-16 | IAUI | $0.4335–$0.4604 | $0.4233 below |
 | 2026-12-16 | PLA | $0.3753–$0.4587 | $0.492 above |
-| 2026-12-16 | NVIT | $0.1475–$0.1803 | $0.1393 below |
 
 ## Check it yourself
 
