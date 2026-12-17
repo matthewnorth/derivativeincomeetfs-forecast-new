@@ -2,7 +2,7 @@
 
 Updated 2026-12-16 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**538** forecasts settled · **499** scored · **39** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**540** forecasts settled · **501** scored · **39** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 485 | 72% | 25% |
-| Last 30 days | 409 | 71% | 24% |
+| All time | 487 | 72% | 24% |
+| Last 30 days | 411 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -20,7 +20,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
 | Defiance | 20 | 65% | 3% |
-| NEOS | 16 | 31% | 32% |
+| NEOS | 18 | 33% | 29% |
 | Kurv | 15 | 87% | 5% |
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 294 | 69% | 28% |
+| range-prov-v1 | 296 | 69% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 151 | 76% | 22% |
@@ -65,6 +65,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-17 | IWMI | $0.5475–$0.5813 | $0.5457 below |
 | 2026-12-16 | QQQI | $0.5622–$0.597 | $0.5566 below |
 | 2026-12-16 | NEHI | $0.5214–$0.5791 | $0.4428 below |
 | 2026-12-16 | IAUI | $0.4335–$0.4604 | $0.4233 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-16 | TEST | $0.1776–$0.217 | $0.1687 below |
 | 2026-12-16 | TSYY | $0.1444–$0.1566 | $0.157 above |
 | 2026-12-16 | COIW | $0.0371–$0.1039 | $0.0332 below |
-| 2026-12-16 | AAPW | $0.1645–$0.4688 | $0.1384 below |
 
 ## Check it yourself
 
