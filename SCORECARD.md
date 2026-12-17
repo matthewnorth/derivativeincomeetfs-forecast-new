@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**570** forecasts settled · **531** scored · **39** void (the answer was already public when it was made, so it does not count) · **290** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**576** forecasts settled · **537** scored · **39** void (the answer was already public when it was made, so it does not count) · **284** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 513 | 72% | 24% |
-| Last 30 days | 436 | 71% | 24% |
+| All time | 519 | 72% | 24% |
+| Last 30 days | 442 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 161 | 75% | 11% |
+| YieldMax | 167 | 75% | 11% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 315 | 70% | 27% |
+| range-prov-v1 | 321 | 70% | 27% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 158 | 76% | 21% |
@@ -65,6 +65,7 @@ Too few to judge yet: 18 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-17 | OARK | $0.1566–$0.1992 | $0.1509 below |
 | 2026-12-17 | MARO | $0.018–$0.0228 | $0.023 above |
 | 2026-12-17 | INYY | $0.23–$0.308 | $0.2191 below |
 | 2026-12-17 | GDXY | $0.0647–$0.0835 | $0.0621 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 18 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-17 | NVDW | $0.1376–$0.4818 | $0.1333 below |
 | 2026-12-17 | IWMI | $0.5475–$0.5813 | $0.5457 below |
 | 2026-12-16 | QQQI | $0.5622–$0.597 | $0.5566 below |
-| 2026-12-16 | NEHI | $0.5214–$0.5791 | $0.4428 below |
 
 ## Check it yourself
 
