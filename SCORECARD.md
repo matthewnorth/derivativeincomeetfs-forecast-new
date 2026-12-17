@@ -2,7 +2,7 @@
 
 Updated 2026-12-16 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**534** forecasts settled · **495** scored · **39** void (the answer was already public when it was made, so it does not count) · **268** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**538** forecasts settled · **499** scored · **39** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,21 +10,21 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 481 | 72% | 25% |
-| Last 30 days | 405 | 71% | 24% |
+| All time | 485 | 72% | 25% |
+| Last 30 days | 409 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 139 | 74% | 11% |
-| Roundhill | 121 | 68% | 59% |
+| Roundhill | 123 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
 | Defiance | 20 | 65% | 3% |
 | NEOS | 16 | 31% | 32% |
 | Kurv | 15 | 87% | 5% |
 | First Trust | 12 | 83% | 17% |
+| State Street | 11 | 100% | 19% |
 | Amplify | 10 | 30% | 34% |
-| State Street | 9 | 100% | 20% |
 | Grayscale | 7 | 57% | 76% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 290 | 69% | 28% |
+| range-prov-v1 | 294 | 69% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 151 | 76% | 22% |
