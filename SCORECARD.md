@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**550** forecasts settled · **511** scored · **39** void (the answer was already public when it was made, so it does not count) · **265** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**550** forecasts settled · **511** scored · **39** void (the answer was already public when it was made, so it does not count) · **299** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
