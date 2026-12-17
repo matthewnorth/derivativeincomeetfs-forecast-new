@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**544** forecasts settled · **505** scored · **39** void (the answer was already public when it was made, so it does not count) · **267** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**550** forecasts settled · **511** scored · **39** void (the answer was already public when it was made, so it does not count) · **265** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 491 | 71% | 25% |
-| Last 30 days | 414 | 71% | 24% |
+| All time | 497 | 71% | 25% |
+| Last 30 days | 420 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 139 | 74% | 11% |
+| YieldMax | 145 | 74% | 11% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 298 | 69% | 28% |
+| range-prov-v1 | 304 | 69% | 28% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 153 | 75% | 22% |
@@ -65,6 +65,7 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-17 | XOMO | $0.0439–$0.0543 | $0.0357 below |
 | 2026-12-17 | SPYI | $0.4955–$0.5261 | $0.4866 below |
 | 2026-12-17 | BTCI | $0.5163–$0.5548 | $0.3878 below |
 | 2026-12-17 | NVDW | $0.1376–$0.4818 | $0.1333 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 14 warnings settled and 0 cuts among them. The comparison 
 | 2026-12-16 | IAUI | $0.4335–$0.4604 | $0.4233 below |
 | 2026-12-16 | PLA | $0.3753–$0.4587 | $0.492 above |
 | 2026-12-16 | NVIT | $0.1475–$0.1803 | $0.1393 below |
-| 2026-12-16 | WDTE | $0.1442–$0.1532 | $0.1404 below |
 
 ## Check it yourself
 
