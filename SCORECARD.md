@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**593** forecasts settled · **554** scored · **39** void (the answer was already public when it was made, so it does not count) · **268** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**594** forecasts settled · **555** scored · **39** void (the answer was already public when it was made, so it does not count) · **267** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 533 | 72% | 24% |
-| Last 30 days | 456 | 71% | 23% |
+| All time | 534 | 72% | 24% |
+| Last 30 days | 457 | 71% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 180 | 75% | 12% |
+| YieldMax | 181 | 75% | 12% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 333 | 70% | 27% |
+| range-prov-v1 | 334 | 69% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 160 | 76% | 21% |
@@ -65,6 +65,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-18 | GMEY | $0.1313–$0.1747 | $0.1224 below |
 | 2026-12-17 | TSMY | $0.0731–$0.0893 | $0.0714 below |
 | 2026-12-17 | HIYY | $0.0648–$0.0928 | $0.0489 below |
 | 2026-12-17 | CRCO | $0.0828–$0.1042 | $0.0786 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-17 | INYY | $0.23–$0.308 | $0.2191 below |
 | 2026-12-17 | GDXY | $0.0647–$0.0835 | $0.0621 below |
 | 2026-12-17 | XOMO | $0.0439–$0.0543 | $0.0357 below |
-| 2026-12-17 | SPYI | $0.4955–$0.5261 | $0.4866 below |
 
 ## Check it yourself
 
