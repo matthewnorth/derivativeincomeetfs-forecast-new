@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**588** forecasts settled · **549** scored · **39** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**590** forecasts settled · **551** scored · **39** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 529 | 72% | 24% |
-| Last 30 days | 452 | 71% | 24% |
+| All time | 531 | 72% | 24% |
+| Last 30 days | 454 | 71% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 177 | 75% | 12% |
+| YieldMax | 178 | 75% | 12% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -25,7 +25,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
 | Amplify | 10 | 30% | 34% |
-| Grayscale | 7 | 57% | 76% |
+| Grayscale | 8 | 63% | 68% |
 | Westwood | 3 | 67% | 2% |
 | TappAlpha | 3 | 33% | 7% |
 | iShares | 3 | 33% | 35% |
@@ -45,7 +45,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 329 | 69% | 27% |
+| range-prov-v1 | 331 | 69% | 27% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 160 | 76% | 21% |
