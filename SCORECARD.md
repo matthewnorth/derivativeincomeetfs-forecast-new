@@ -2,7 +2,7 @@
 
 Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**581** forecasts settled · **542** scored · **39** void (the answer was already public when it was made, so it does not count) · **279** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**588** forecasts settled · **549** scored · **39** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 522 | 72% | 24% |
-| Last 30 days | 445 | 71% | 24% |
+| All time | 529 | 72% | 24% |
+| Last 30 days | 452 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 170 | 75% | 11% |
+| YieldMax | 177 | 75% | 12% |
 | Roundhill | 124 | 68% | 58% |
 | GraniteShares | 78 | 82% | 6% |
 | REX | 24 | 88% | 12% |
@@ -45,10 +45,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 323 | 70% | 27% |
+| range-prov-v1 | 329 | 69% | 27% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 159 | 76% | 21% |
+| range-v3 (current) | 160 | 76% | 21% |
 
 ## Cut warnings
 
@@ -65,6 +65,9 @@ Too few to judge yet: 20 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-17 | TSMY | $0.0731–$0.0893 | $0.0714 below |
+| 2026-12-17 | HIYY | $0.0648–$0.0928 | $0.0489 below |
+| 2026-12-17 | CRCO | $0.0828–$0.1042 | $0.0786 below |
 | 2026-12-17 | RDYY | $0.0911–$0.1141 | $0.0854 below |
 | 2026-12-17 | OARK | $0.1566–$0.1992 | $0.1509 below |
 | 2026-12-17 | MARO | $0.018–$0.0228 | $0.023 above |
@@ -72,9 +75,6 @@ Too few to judge yet: 20 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-17 | GDXY | $0.0647–$0.0835 | $0.0621 below |
 | 2026-12-17 | XOMO | $0.0439–$0.0543 | $0.0357 below |
 | 2026-12-17 | SPYI | $0.4955–$0.5261 | $0.4866 below |
-| 2026-12-17 | BTCI | $0.5163–$0.5548 | $0.3878 below |
-| 2026-12-17 | NVDW | $0.1376–$0.4818 | $0.1333 below |
-| 2026-12-17 | IWMI | $0.5475–$0.5813 | $0.5457 below |
 
 ## Check it yourself
 
