@@ -1,6 +1,6 @@
 # Scorecard
 
-Updated 2026-12-17 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-18 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
 **594** forecasts settled · **555** scored · **39** void (the answer was already public when it was made, so it does not count) · **267** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
@@ -11,7 +11,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | All time | 534 | 72% | 24% |
-| Last 30 days | 457 | 71% | 23% |
+| Last 30 days | 430 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -57,7 +57,7 @@ Each gives the probability that a fund's next payout is cut by more than 20%. Sc
 | | Forecasts | Brier | vs the historical cut rate | Warned (≥12%) | Of those, cut | Cut rate overall |
 | --- | --- | --- | --- | --- | --- | --- |
 | All time | 21 | 0.047 | too few to judge | 4 | 0% | 5% |
-| Last 30 days | 13 | 0.074 | too few to judge | 3 | 0% | 8% |
+| Last 30 days | 12 | 0.079 | too few to judge | 3 | 0% | 8% |
 
 Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
 
