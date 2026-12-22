@@ -2,7 +2,7 @@
 
 Updated 2026-12-22 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**618** forecasts settled · **578** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**619** forecasts settled · **579** scored · **40** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 557 | 72% | 23% |
-| Last 30 days | 445 | 71% | 24% |
+| All time | 558 | 72% | 23% |
+| Last 30 days | 446 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 181 | 75% | 12% |
 | Roundhill | 134 | 69% | 56% |
 | GraniteShares | 86 | 80% | 6% |
-| REX | 26 | 88% | 12% |
+| REX | 27 | 85% | 12% |
 | NEOS | 21 | 33% | 27% |
 | Defiance | 21 | 62% | 3% |
 | Kurv | 15 | 87% | 5% |
@@ -48,7 +48,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 344 | 69% | 27% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 173 | 76% | 20% |
+| range-v3 (current) | 174 | 76% | 20% |
 
 ## Cut warnings
 
@@ -65,6 +65,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-22 | TSII | $0.0797–$0.129 | $0.1294 above |
 | 2026-12-22 | QLDY | $0.1219–$0.1295 | $0.1314 above |
 | 2026-12-22 | QBY | $0.0513–$0.0572 | $0.058 above |
 | 2026-12-22 | HOYY | $0.0451–$0.0482 | $0.045 below |
@@ -74,7 +75,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-18 | GMEY | $0.1313–$0.1747 | $0.1224 below |
 | 2026-12-17 | TSMY | $0.0731–$0.0893 | $0.0714 below |
 | 2026-12-17 | HIYY | $0.0648–$0.0928 | $0.0489 below |
-| 2026-12-17 | CRCO | $0.0828–$0.1042 | $0.0786 below |
 
 ## Check it yourself
 
