@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-21 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-22 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**608** forecasts settled · **568** scored · **40** void (the answer was already public when it was made, so it does not count) · **277** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**614** forecasts settled · **574** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 547 | 72% | 24% |
-| Last 30 days | 435 | 71% | 24% |
+| All time | 553 | 72% | 23% |
+| Last 30 days | 441 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 181 | 75% | 12% |
 | Roundhill | 133 | 68% | 57% |
-| GraniteShares | 80 | 81% | 6% |
-| REX | 24 | 88% | 12% |
+| GraniteShares | 85 | 80% | 6% |
+| REX | 25 | 88% | 12% |
 | NEOS | 21 | 33% | 27% |
 | Defiance | 20 | 65% | 3% |
 | Kurv | 15 | 87% | 5% |
@@ -45,10 +45,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 341 | 70% | 27% |
+| range-prov-v1 | 342 | 70% | 27% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 166 | 77% | 21% |
+| range-v3 (current) | 171 | 76% | 20% |
 
 ## Cut warnings
 
@@ -65,6 +65,8 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-22 | QBY | $0.0513–$0.0572 | $0.058 above |
+| 2026-12-22 | HOYY | $0.0451–$0.0482 | $0.045 below |
 | 2026-12-22 | WEEK | $0.0726–$0.0771 | $0.0774 above |
 | 2026-12-22 | PLYY | $0.0737–$0.0786 | $0.079 above |
 | 2026-12-22 | MSFW | $0.038–$0.1051 | $0.1625 above |
@@ -73,8 +75,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-17 | HIYY | $0.0648–$0.0928 | $0.0489 below |
 | 2026-12-17 | CRCO | $0.0828–$0.1042 | $0.0786 below |
 | 2026-12-17 | RDYY | $0.0911–$0.1141 | $0.0854 below |
-| 2026-12-17 | OARK | $0.1566–$0.1992 | $0.1509 below |
-| 2026-12-17 | MARO | $0.018–$0.0228 | $0.023 above |
 
 ## Check it yourself
 
