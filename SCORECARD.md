@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**636** forecasts settled · **596** scored · **40** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**638** forecasts settled · **598** scored · **40** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 575 | 72% | 23% |
-| Last 30 days | 459 | 72% | 23% |
+| All time | 577 | 72% | 23% |
+| Last 30 days | 461 | 72% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 181 | 75% | 12% |
 | Roundhill | 142 | 70% | 54% |
 | GraniteShares | 92 | 79% | 6% |
-| REX | 27 | 85% | 12% |
+| REX | 28 | 82% | 12% |
 | NEOS | 24 | 33% | 24% |
 | Defiance | 21 | 62% | 3% |
 | Kurv | 15 | 87% | 5% |
@@ -42,13 +42,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
+| Simplify | 1 | 100% | 4% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 353 | 70% | 26% |
+| range-prov-v1 | 354 | 70% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 182 | 75% | 19% |
+| range-v3 (current) | 183 | 75% | 19% |
 
 ## Cut warnings
 
@@ -65,6 +66,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-23 | AIPI | $0.1822–$0.1994 | $0.2079 above |
 | 2026-12-23 | QQQH | $0.3688–$0.3916 | $0.3921 above |
 | 2026-12-23 | NLSI | $0.2025–$0.2212 | $0.2441 above |
 | 2026-12-23 | TSYY | $0.1521–$0.167 | $0.152 below |
@@ -74,7 +76,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-22 | QLDY | $0.1219–$0.1295 | $0.1314 above |
 | 2026-12-22 | QBY | $0.0513–$0.0572 | $0.058 above |
 | 2026-12-22 | HOYY | $0.0451–$0.0482 | $0.045 below |
-| 2026-12-22 | WEEK | $0.0726–$0.0771 | $0.0774 above |
 
 ## Check it yourself
 
