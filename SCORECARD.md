@@ -2,7 +2,7 @@
 
 Updated 2026-12-22 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**627** forecasts settled · **587** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**629** forecasts settled · **589** scored · **40** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 566 | 72% | 23% |
-| Last 30 days | 454 | 71% | 24% |
+| All time | 568 | 72% | 23% |
+| Last 30 days | 456 | 71% | 24% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 181 | 75% | 12% |
 | Roundhill | 140 | 69% | 55% |
-| GraniteShares | 87 | 79% | 6% |
+| GraniteShares | 89 | 79% | 6% |
 | REX | 27 | 85% | 12% |
 | NEOS | 22 | 36% | 25% |
 | Defiance | 21 | 62% | 3% |
@@ -48,7 +48,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 350 | 70% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 176 | 76% | 20% |
+| range-v3 (current) | 178 | 75% | 20% |
 
 ## Cut warnings
 
@@ -65,6 +65,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-23 | TSYY | $0.1521–$0.167 | $0.152 below |
 | 2026-12-22 | SEMY | $0.107–$0.1161 | $0.119 above |
 | 2026-12-22 | COIW | $0.0133–$0.0531 | $0.0664 above |
 | 2026-12-22 | TSII | $0.0797–$0.129 | $0.1294 above |
@@ -74,7 +75,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-22 | WEEK | $0.0726–$0.0771 | $0.0774 above |
 | 2026-12-22 | PLYY | $0.0737–$0.0786 | $0.079 above |
 | 2026-12-22 | MSFW | $0.038–$0.1051 | $0.1625 above |
-| 2026-12-18 | GMEY | $0.1313–$0.1747 | $0.1224 below |
 
 ## Check it yourself
 
