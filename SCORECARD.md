@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**640** forecasts settled · **600** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**643** forecasts settled · **603** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 579 | 72% | 23% |
-| Last 30 days | 463 | 72% | 23% |
+| All time | 582 | 72% | 23% |
+| Last 30 days | 466 | 72% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 181 | 75% | 12% |
+| YieldMax | 182 | 75% | 12% |
 | Roundhill | 142 | 70% | 54% |
 | GraniteShares | 92 | 79% | 6% |
-| REX | 28 | 82% | 12% |
+| REX | 29 | 79% | 11% |
 | NEOS | 24 | 33% | 24% |
 | Defiance | 21 | 62% | 3% |
 | Kurv | 15 | 87% | 5% |
@@ -31,12 +31,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | iShares | 3 | 33% | 35% |
 | ProShares | 3 | 67% | 29% |
 | ca | 3 | 100% | 0% |
+| Simplify | 3 | 100% | 4% |
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
 | Columbia | 2 | 100% | 4% |
 | Invesco | 2 | 50% | 11% |
-| Simplify | 2 | 100% | 6% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
 | Hartford | 1 | 100% | 3% |
@@ -46,10 +46,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 356 | 70% | 26% |
+| range-prov-v1 | 358 | 70% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 183 | 75% | 19% |
+| range-v3 (current) | 184 | 74% | 19% |
 
 ## Cut warnings
 
@@ -66,6 +66,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-23 | CEPI | $0.1693–$0.1849 | $0.1896 above |
 | 2026-12-23 | AIPI | $0.1822–$0.1994 | $0.2079 above |
 | 2026-12-23 | QQQH | $0.3688–$0.3916 | $0.3921 above |
 | 2026-12-23 | NLSI | $0.2025–$0.2212 | $0.2441 above |
@@ -75,7 +76,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-22 | TSII | $0.0797–$0.129 | $0.1294 above |
 | 2026-12-22 | QLDY | $0.1219–$0.1295 | $0.1314 above |
 | 2026-12-22 | QBY | $0.0513–$0.0572 | $0.058 above |
-| 2026-12-22 | HOYY | $0.0451–$0.0482 | $0.045 below |
 
 ## Check it yourself
 
