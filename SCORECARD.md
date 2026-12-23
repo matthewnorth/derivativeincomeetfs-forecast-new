@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**643** forecasts settled · **603** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**651** forecasts settled · **611** scored · **40** void (the answer was already public when it was made, so it does not count) · **293** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,17 +10,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 582 | 72% | 23% |
-| Last 30 days | 466 | 72% | 23% |
+| All time | 590 | 72% | 23% |
+| Last 30 days | 474 | 72% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 182 | 75% | 12% |
+| YieldMax | 189 | 76% | 11% |
 | Roundhill | 142 | 70% | 54% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 29 | 79% | 11% |
 | NEOS | 24 | 33% | 24% |
-| Defiance | 21 | 62% | 3% |
+| Defiance | 22 | 59% | 4% |
 | Kurv | 15 | 87% | 5% |
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
@@ -46,7 +46,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 358 | 70% | 26% |
+| range-prov-v1 | 366 | 70% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 184 | 74% | 19% |
@@ -66,6 +66,7 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-23 | WDTE | $0.1347–$0.143 | $0.1477 above |
 | 2026-12-23 | CEPI | $0.1693–$0.1849 | $0.1896 above |
 | 2026-12-23 | AIPI | $0.1822–$0.1994 | $0.2079 above |
 | 2026-12-23 | QQQH | $0.3688–$0.3916 | $0.3921 above |
@@ -75,7 +76,6 @@ Too few to judge yet: 21 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-22 | COIW | $0.0133–$0.0531 | $0.0664 above |
 | 2026-12-22 | TSII | $0.0797–$0.129 | $0.1294 above |
 | 2026-12-22 | QLDY | $0.1219–$0.1295 | $0.1314 above |
-| 2026-12-22 | QBY | $0.0513–$0.0572 | $0.058 above |
 
 ## Check it yourself
 
