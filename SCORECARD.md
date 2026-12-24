@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**679** forecasts settled · **639** scored · **40** void (the answer was already public when it was made, so it does not count) · **302** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**686** forecasts settled · **646** scored · **40** void (the answer was already public when it was made, so it does not count) · **295** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,17 +10,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 614 | 71% | 22% |
-| Last 30 days | 498 | 71% | 23% |
+| All time | 621 | 71% | 23% |
+| Last 30 days | 505 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 211 | 72% | 13% |
-| Roundhill | 142 | 70% | 54% |
+| YieldMax | 212 | 72% | 13% |
+| Roundhill | 145 | 70% | 56% |
 | GraniteShares | 92 | 79% | 6% |
-| REX | 29 | 79% | 11% |
+| REX | 30 | 77% | 11% |
 | NEOS | 24 | 33% | 24% |
-| Defiance | 22 | 59% | 4% |
+| Defiance | 24 | 54% | 4% |
 | Kurv | 15 | 87% | 5% |
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
@@ -46,10 +46,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 386 | 69% | 25% |
+| range-prov-v1 | 392 | 69% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 188 | 74% | 19% |
+| range-v3 (current) | 189 | 74% | 19% |
 
 ## Cut warnings
 
@@ -66,16 +66,16 @@ Too few to judge yet: 25 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-24 | TSLW | $0.0787–$0.3148 | $0.049 below |
+| 2026-12-24 | QQQY | $0.0991–$0.1053 | $0.1098 above |
+| 2026-12-24 | IWMY | $0.0819–$0.087 | $0.0872 above |
+| 2026-12-24 | FEPI | $0.1587–$0.1708 | $0.1797 above |
 | 2026-12-24 | CHPY | $0.318–$0.3886 | $0.3937 above |
 | 2026-12-23 | XOMO | $0.0319–$0.0395 | $0.048 above |
 | 2026-12-23 | TSLY | $0.1296–$0.1979 | $0.2287 above |
 | 2026-12-23 | SMCY | $0.0263–$0.0353 | $0.0492 above |
 | 2026-12-23 | PLTY | $0.2154–$0.3794 | $0.6593 above |
 | 2026-12-23 | NVDY | $0.0485–$0.0911 | $0.0977 above |
-| 2026-12-23 | HOOY | $0.1681–$0.2285 | $0.2765 above |
-| 2026-12-23 | GDXY | $0.0495–$0.0747 | $0.0855 above |
-| 2026-12-23 | FBY | $0.0527–$0.0727 | $0.1195 above |
-| 2026-12-23 | DRAY | $0.0579–$0.0725 | $0.0943 above |
 
 ## Check it yourself
 
