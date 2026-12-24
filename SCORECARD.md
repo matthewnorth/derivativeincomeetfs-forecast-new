@@ -2,7 +2,7 @@
 
 Updated 2026-12-24 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**715** forecasts settled · **675** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**716** forecasts settled · **676** scored · **40** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 647 | 70% | 23% |
-| Last 30 days | 525 | 69% | 23% |
+| All time | 648 | 70% | 23% |
+| Last 30 days | 526 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 234 | 70% | 14% |
+| YieldMax | 235 | 70% | 14% |
 | Roundhill | 145 | 70% | 56% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 30 | 77% | 11% |
@@ -46,7 +46,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 412 | 68% | 26% |
+| range-prov-v1 | 413 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 195 | 73% | 19% |
@@ -66,6 +66,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-24 | RDYY | $0.0695–$0.1013 | $0.1718 above |
 | 2026-12-24 | DIPS | $0.4977–$0.9583 | $0.3914 below |
 | 2026-12-24 | USOY | $0.0405–$0.0474 | $0.049 above |
 | 2026-12-24 | GOLI | $0.0389–$0.0436 | $0.0487 above |
@@ -75,7 +76,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-24 | GOOY | $0.0454–$0.0558 | $0.0689 above |
 | 2026-12-24 | YSPC | $0.3903–$0.4771 | $0.6297 above |
 | 2026-12-24 | XYZY | $0.1007–$0.1739 | $0.18 above |
-| 2026-12-24 | SNOY | $0.0645–$0.1085 | $0.1216 above |
 
 ## Check it yourself
 
