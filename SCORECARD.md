@@ -1,8 +1,8 @@
 # Scorecard
 
-Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-24 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**693** forecasts settled · **653** scored · **40** void (the answer was already public when it was made, so it does not count) · **288** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**700** forecasts settled · **660** scored · **40** void (the answer was already public when it was made, so it does not count) · **281** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 626 | 70% | 23% |
-| Last 30 days | 510 | 70% | 23% |
+| All time | 633 | 70% | 23% |
+| Last 30 days | 511 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 217 | 72% | 13% |
+| YieldMax | 224 | 71% | 13% |
 | Roundhill | 145 | 70% | 56% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 30 | 77% | 11% |
@@ -46,7 +46,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 396 | 69% | 26% |
+| range-prov-v1 | 403 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 190 | 74% | 19% |
@@ -66,16 +66,16 @@ Too few to judge yet: 27 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-24 | YSPC | $0.3903–$0.4771 | $0.6297 above |
+| 2026-12-24 | XYZY | $0.1007–$0.1739 | $0.18 above |
+| 2026-12-24 | SNOY | $0.0645–$0.1085 | $0.1216 above |
+| 2026-12-24 | HIYY | $0.0402–$0.0576 | $0.072 above |
 | 2026-12-24 | FIAT | $0.3063–$0.4515 | $0.2488 below |
 | 2026-12-24 | CRSH | $0.1593–$0.1947 | $0.1367 below |
 | 2026-12-24 | TSLW | $0.0787–$0.3148 | $0.049 below |
 | 2026-12-24 | QQQY | $0.0991–$0.1053 | $0.1098 above |
 | 2026-12-24 | IWMY | $0.0819–$0.087 | $0.0872 above |
 | 2026-12-24 | FEPI | $0.1587–$0.1708 | $0.1797 above |
-| 2026-12-24 | CHPY | $0.318–$0.3886 | $0.3937 above |
-| 2026-12-23 | XOMO | $0.0319–$0.0395 | $0.048 above |
-| 2026-12-23 | TSLY | $0.1296–$0.1979 | $0.2287 above |
-| 2026-12-23 | SMCY | $0.0263–$0.0353 | $0.0492 above |
 
 ## Check it yourself
 
