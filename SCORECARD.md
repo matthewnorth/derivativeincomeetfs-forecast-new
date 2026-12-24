@@ -2,7 +2,7 @@
 
 Updated 2026-12-23 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**676** forecasts settled · **636** scored · **40** void (the answer was already public when it was made, so it does not count) · **305** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**678** forecasts settled · **638** scored · **40** void (the answer was already public when it was made, so it does not count) · **303** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 611 | 71% | 23% |
-| Last 30 days | 495 | 71% | 23% |
+| All time | 613 | 71% | 23% |
+| Last 30 days | 497 | 71% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -26,12 +26,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | State Street | 11 | 100% | 19% |
 | Amplify | 10 | 30% | 34% |
 | Grayscale | 9 | 67% | 61% |
+| Simplify | 5 | 100% | 4% |
 | TappAlpha | 4 | 50% | 7% |
 | Westwood | 3 | 67% | 2% |
 | iShares | 3 | 33% | 35% |
 | ProShares | 3 | 67% | 29% |
 | ca | 3 | 100% | 0% |
-| Simplify | 3 | 100% | 4% |
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | VistaShares | 2 | 0% | 8% |
@@ -46,7 +46,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 383 | 69% | 26% |
+| range-prov-v1 | 385 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 188 | 74% | 19% |
