@@ -2,7 +2,7 @@
 
 Updated 2026-12-24 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**712** forecasts settled · **672** scored · **40** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**715** forecasts settled · **675** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,17 +10,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 644 | 70% | 23% |
-| Last 30 days | 522 | 70% | 23% |
+| All time | 647 | 70% | 23% |
+| Last 30 days | 525 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 233 | 70% | 13% |
+| YieldMax | 234 | 70% | 14% |
 | Roundhill | 145 | 70% | 56% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 30 | 77% | 11% |
+| Defiance | 26 | 50% | 4% |
 | NEOS | 24 | 33% | 24% |
-| Defiance | 24 | 54% | 4% |
 | Kurv | 15 | 87% | 5% |
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
@@ -46,10 +46,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 411 | 68% | 26% |
+| range-prov-v1 | 412 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 193 | 74% | 19% |
+| range-v3 (current) | 195 | 73% | 19% |
 
 ## Cut warnings
 
@@ -66,6 +66,9 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-24 | DIPS | $0.4977–$0.9583 | $0.3914 below |
+| 2026-12-24 | USOY | $0.0405–$0.0474 | $0.049 above |
+| 2026-12-24 | GOLI | $0.0389–$0.0436 | $0.0487 above |
 | 2026-12-24 | TSMY | $0.0643–$0.0785 | $0.1201 above |
 | 2026-12-24 | OARK | $0.1328–$0.169 | $0.3228 above |
 | 2026-12-24 | MSFO | $0.0404–$0.0558 | $0.0582 above |
@@ -73,9 +76,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-24 | YSPC | $0.3903–$0.4771 | $0.6297 above |
 | 2026-12-24 | XYZY | $0.1007–$0.1739 | $0.18 above |
 | 2026-12-24 | SNOY | $0.0645–$0.1085 | $0.1216 above |
-| 2026-12-24 | HIYY | $0.0402–$0.0576 | $0.072 above |
-| 2026-12-24 | FIAT | $0.3063–$0.4515 | $0.2488 below |
-| 2026-12-24 | CRSH | $0.1593–$0.1947 | $0.1367 below |
 
 ## Check it yourself
 
