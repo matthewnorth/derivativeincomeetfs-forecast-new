@@ -2,7 +2,7 @@
 
 Updated 2026-12-24 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**700** forecasts settled · **660** scored · **40** void (the answer was already public when it was made, so it does not count) · **281** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**707** forecasts settled · **667** scored · **40** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,12 +10,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 633 | 70% | 23% |
-| Last 30 days | 511 | 70% | 23% |
+| All time | 639 | 70% | 23% |
+| Last 30 days | 517 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| YieldMax | 224 | 71% | 13% |
+| YieldMax | 230 | 70% | 13% |
 | Roundhill | 145 | 70% | 56% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 30 | 77% | 11% |
@@ -46,10 +46,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 403 | 68% | 26% |
+| range-prov-v1 | 408 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 190 | 74% | 19% |
+| range-v3 (current) | 191 | 74% | 19% |
 
 ## Cut warnings
 
@@ -57,15 +57,18 @@ Each gives the probability that a fund's next payout is cut by more than 20%. Sc
 
 | | Forecasts | Brier | vs the historical cut rate | Warned (≥12%) | Of those, cut | Cut rate overall |
 | --- | --- | --- | --- | --- | --- | --- |
-| All time | 27 | 0.038 | too few to judge | 5 | 0% | 4% |
-| Last 30 days | 18 | 0.055 | too few to judge | 4 | 0% | 6% |
+| All time | 28 | 0.037 | too few to judge | 5 | 0% | 4% |
+| Last 30 days | 19 | 0.052 | too few to judge | 4 | 0% | 5% |
 
-Too few to judge yet: 27 warnings settled and 1 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
+Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison with the historical cut rate is shown once 30 have settled and at least one fund has been cut.
 
 ## Latest misses
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-24 | OARK | $0.1328–$0.169 | $0.3228 above |
+| 2026-12-24 | MSFO | $0.0404–$0.0558 | $0.0582 above |
+| 2026-12-24 | GOOY | $0.0454–$0.0558 | $0.0689 above |
 | 2026-12-24 | YSPC | $0.3903–$0.4771 | $0.6297 above |
 | 2026-12-24 | XYZY | $0.1007–$0.1739 | $0.18 above |
 | 2026-12-24 | SNOY | $0.0645–$0.1085 | $0.1216 above |
@@ -73,9 +76,6 @@ Too few to judge yet: 27 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-24 | FIAT | $0.3063–$0.4515 | $0.2488 below |
 | 2026-12-24 | CRSH | $0.1593–$0.1947 | $0.1367 below |
 | 2026-12-24 | TSLW | $0.0787–$0.3148 | $0.049 below |
-| 2026-12-24 | QQQY | $0.0991–$0.1053 | $0.1098 above |
-| 2026-12-24 | IWMY | $0.0819–$0.087 | $0.0872 above |
-| 2026-12-24 | FEPI | $0.1587–$0.1708 | $0.1797 above |
 
 ## Check it yourself
 
