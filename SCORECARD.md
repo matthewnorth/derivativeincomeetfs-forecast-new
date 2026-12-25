@@ -2,7 +2,7 @@
 
 Updated 2026-12-25 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**717** forecasts settled · **677** scored · **40** void (the answer was already public when it was made, so it does not count) · **269** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**719** forecasts settled · **679** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 649 | 69% | 23% |
-| Last 30 days | 523 | 69% | 23% |
+| All time | 651 | 70% | 23% |
+| Last 30 days | 525 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
-| Roundhill | 145 | 70% | 56% |
+| Roundhill | 146 | 70% | 55% |
 | GraniteShares | 92 | 79% | 6% |
 | REX | 30 | 77% | 11% |
 | Defiance | 26 | 50% | 4% |
@@ -39,6 +39,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Invesco | 2 | 50% | 11% |
 | Main Management | 1 | 100% | 1% |
 | KraneShares | 1 | 0% | 79% |
+| Fidelity | 1 | 100% | 10% |
 | Hartford | 1 | 100% | 3% |
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
@@ -46,10 +47,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 414 | 67% | 26% |
+| range-prov-v1 | 415 | 67% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 195 | 73% | 19% |
+| range-v3 (current) | 196 | 73% | 19% |
 
 ## Cut warnings
 
