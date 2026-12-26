@@ -2,7 +2,7 @@
 
 Updated 2026-12-25 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**723** forecasts settled · **683** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**724** forecasts settled · **684** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 655 | 69% | 23% |
-| Last 30 days | 529 | 69% | 23% |
+| All time | 656 | 69% | 23% |
+| Last 30 days | 530 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -44,10 +44,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | NestYield | 1 | 0% | 89% |
+| mp | 1 | 100% | 25% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 418 | 67% | 26% |
+| range-prov-v1 | 419 | 67% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 197 | 73% | 19% |
