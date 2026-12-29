@@ -2,7 +2,7 @@
 
 Updated 2026-12-28 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**728** forecasts settled · **688** scored · **40** void (the answer was already public when it was made, so it does not count) · **279** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**729** forecasts settled · **689** scored · **40** void (the answer was already public when it was made, so it does not count) · **283** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 660 | 69% | 23% |
-| Last 30 days | 523 | 69% | 23% |
+| All time | 661 | 69% | 23% |
+| Last 30 days | 524 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -26,11 +26,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | State Street | 11 | 100% | 19% |
 | Amplify | 10 | 30% | 34% |
 | Grayscale | 9 | 67% | 61% |
+| ProShares | 5 | 60% | 36% |
 | Simplify | 5 | 100% | 4% |
 | VistaShares | 4 | 25% | 6% |
 | TappAlpha | 4 | 50% | 7% |
 | Invesco | 4 | 25% | 26% |
-| ProShares | 4 | 50% | 42% |
 | ca | 4 | 100% | 0% |
 | Westwood | 3 | 67% | 2% |
 | iShares | 3 | 33% | 35% |
@@ -48,7 +48,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 421 | 67% | 26% |
+| range-prov-v1 | 422 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 199 | 73% | 19% |
