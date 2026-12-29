@@ -2,7 +2,7 @@
 
 Updated 2026-12-28 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**727** forecasts settled · **687** scored · **40** void (the answer was already public when it was made, so it does not count) · **270** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**728** forecasts settled · **688** scored · **40** void (the answer was already public when it was made, so it does not count) · **279** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 659 | 69% | 23% |
-| Last 30 days | 522 | 69% | 23% |
+| All time | 660 | 69% | 23% |
+| Last 30 days | 523 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -38,12 +38,12 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Global X | 2 | 100% | 8% |
 | Main Management | 2 | 100% | 2% |
 | Columbia | 2 | 100% | 4% |
+| NestYield | 2 | 0% | 50% |
 | KraneShares | 1 | 0% | 79% |
 | Fidelity | 1 | 100% | 10% |
 | Hartford | 1 | 100% | 3% |
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
-| NestYield | 1 | 0% | 89% |
 | mp | 1 | 100% | 25% |
 
 | Model | Forecasts | Inside the range | Average error |
@@ -51,7 +51,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 421 | 67% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 198 | 73% | 19% |
+| range-v3 (current) | 199 | 73% | 19% |
 
 ## Cut warnings
 
@@ -68,6 +68,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-28 | EGGY | $0.4618–$0.5847 | $0.6 above |
 | 2026-12-25 | ITWO | $0.1264–$0.3233 | $1.027 above |
 | 2026-12-25 | PBP | $0.15–$0.2007 | $0.705 above |
 | 2026-12-25 | QQA | $0.3825–$0.4316 | $0.447 above |
@@ -77,7 +78,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-24 | USOY | $0.0405–$0.0474 | $0.049 above |
 | 2026-12-24 | GOLI | $0.0389–$0.0436 | $0.0487 above |
 | 2026-12-24 | TSMY | $0.0643–$0.0785 | $0.1201 above |
-| 2026-12-24 | OARK | $0.1328–$0.169 | $0.3228 above |
 
 ## Check it yourself
 
