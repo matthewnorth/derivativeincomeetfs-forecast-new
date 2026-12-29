@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**749** forecasts settled · **709** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**751** forecasts settled · **711** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 681 | 70% | 23% |
-| Last 30 days | 544 | 69% | 23% |
+| All time | 683 | 70% | 23% |
+| Last 30 days | 546 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
-| Roundhill | 156 | 71% | 53% |
+| Roundhill | 157 | 71% | 53% |
 | GraniteShares | 100 | 80% | 6% |
-| REX | 30 | 77% | 11% |
+| REX | 31 | 74% | 12% |
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
@@ -48,10 +48,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 432 | 68% | 26% |
+| range-prov-v1 | 433 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 209 | 74% | 18% |
+| range-v3 (current) | 210 | 73% | 18% |
 
 ## Cut warnings
 
@@ -68,6 +68,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-29 | TSII | $0.104–$0.1652 | $0.1008 below |
 | 2026-12-29 | MAAY | $0.052–$0.0558 | $0.046 below |
 | 2026-12-29 | GOOW | $0.0873–$0.3492 | $0.4201 above |
 | 2026-12-29 | AMDW | $0.2317–$0.9269 | $1.1756 above |
@@ -77,7 +78,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-25 | QQA | $0.3825–$0.4316 | $0.447 above |
 | 2026-12-24 | TPRY | $0.1715–$0.203 | $0.2031 above |
 | 2026-12-24 | RDYY | $0.0695–$0.1013 | $0.1718 above |
-| 2026-12-24 | DIPS | $0.4977–$0.9583 | $0.3914 below |
 
 ## Check it yourself
 
