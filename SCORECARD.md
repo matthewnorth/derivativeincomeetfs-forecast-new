@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**752** forecasts settled · **712** scored · **40** void (the answer was already public when it was made, so it does not count) · **274** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**754** forecasts settled · **714** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,21 +10,21 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 684 | 70% | 23% |
-| Last 30 days | 547 | 69% | 23% |
+| All time | 686 | 70% | 23% |
+| Last 30 days | 549 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
 | Roundhill | 157 | 71% | 53% |
 | GraniteShares | 100 | 80% | 6% |
-| REX | 32 | 75% | 12% |
+| REX | 33 | 76% | 12% |
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
 | First Trust | 12 | 83% | 17% |
 | State Street | 11 | 100% | 19% |
-| Amplify | 10 | 30% | 34% |
+| Amplify | 11 | 27% | 31% |
 | Grayscale | 9 | 67% | 61% |
 | ProShares | 8 | 75% | 33% |
 | Simplify | 5 | 100% | 4% |
@@ -48,10 +48,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 433 | 68% | 26% |
+| range-prov-v1 | 434 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 211 | 73% | 18% |
+| range-v3 (current) | 212 | 74% | 18% |
 
 ## Cut warnings
 
@@ -68,6 +68,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-29 | SOFR | $0.3162–$0.3358 | $0.3362 above |
 | 2026-12-29 | TSII | $0.104–$0.1652 | $0.1008 below |
 | 2026-12-29 | MAAY | $0.052–$0.0558 | $0.046 below |
 | 2026-12-29 | GOOW | $0.0873–$0.3492 | $0.4201 above |
@@ -77,7 +78,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-25 | PBP | $0.15–$0.2007 | $0.705 above |
 | 2026-12-25 | QQA | $0.3825–$0.4316 | $0.447 above |
 | 2026-12-24 | TPRY | $0.1715–$0.203 | $0.2031 above |
-| 2026-12-24 | RDYY | $0.0695–$0.1013 | $0.1718 above |
 
 ## Check it yourself
 
