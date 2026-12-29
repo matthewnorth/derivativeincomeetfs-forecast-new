@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**751** forecasts settled · **711** scored · **40** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**752** forecasts settled · **712** scored · **40** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,15 +10,15 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 683 | 70% | 23% |
-| Last 30 days | 546 | 69% | 23% |
+| All time | 684 | 70% | 23% |
+| Last 30 days | 547 | 69% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
 | Roundhill | 157 | 71% | 53% |
 | GraniteShares | 100 | 80% | 6% |
-| REX | 31 | 74% | 12% |
+| REX | 32 | 75% | 12% |
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
@@ -51,7 +51,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 433 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 210 | 73% | 18% |
+| range-v3 (current) | 211 | 73% | 18% |
 
 ## Cut warnings
 
