@@ -2,7 +2,7 @@
 
 Updated 2026-12-29 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**765** forecasts settled · **725** scored · **40** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**767** forecasts settled · **727** scored · **40** void (the answer was already public when it was made, so it does not count) · **277** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 697 | 70% | 22% |
-| Last 30 days | 560 | 70% | 23% |
+| All time | 699 | 70% | 23% |
+| Last 30 days | 562 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -22,7 +22,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
-| First Trust | 12 | 83% | 17% |
+| First Trust | 13 | 77% | 22% |
 | Amplify | 12 | 25% | 35% |
 | State Street | 11 | 100% | 19% |
 | Grayscale | 9 | 67% | 61% |
@@ -45,10 +45,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | T. Rowe Price | 1 | 0% | 36% |
 | Cullen | 1 | 100% | 12% |
 | mp | 1 | 100% | 25% |
+| ak | 1 | 100% | 43% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 440 | 68% | 26% |
+| range-prov-v1 | 442 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 217 | 74% | 18% |
@@ -68,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
 | 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
 | 2026-12-29 | SOFR | $0.3162–$0.3358 | $0.3362 above |
@@ -77,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-29 | AMDW | $0.2317–$0.9269 | $1.1756 above |
 | 2026-12-28 | EGGY | $0.4618–$0.5847 | $0.6 above |
 | 2026-12-25 | ITWO | $0.1264–$0.3233 | $1.027 above |
-| 2026-12-25 | PBP | $0.15–$0.2007 | $0.705 above |
 
 ## Check it yourself
 
