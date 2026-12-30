@@ -2,7 +2,7 @@
 
 Updated 2026-12-30 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**769** forecasts settled · **729** scored · **40** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**771** forecasts settled · **731** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 701 | 70% | 23% |
-| Last 30 days | 564 | 70% | 23% |
+| All time | 703 | 70% | 23% |
+| Last 30 days | 566 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
-| Roundhill | 163 | 71% | 52% |
-| GraniteShares | 105 | 81% | 5% |
+| Roundhill | 164 | 71% | 52% |
+| GraniteShares | 106 | 80% | 5% |
 | REX | 33 | 76% | 12% |
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
@@ -52,7 +52,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 444 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 217 | 74% | 18% |
+| range-v3 (current) | 219 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-30 | TSYY | $0.1459–$0.1588 | $0.1604 above |
 | 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
 | 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-29 | GOOW | $0.0873–$0.3492 | $0.4201 above |
 | 2026-12-29 | AMDW | $0.2317–$0.9269 | $1.1756 above |
 | 2026-12-28 | EGGY | $0.4618–$0.5847 | $0.6 above |
-| 2026-12-25 | ITWO | $0.1264–$0.3233 | $1.027 above |
 
 ## Check it yourself
 
