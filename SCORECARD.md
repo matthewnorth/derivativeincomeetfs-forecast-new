@@ -2,7 +2,7 @@
 
 Updated 2026-12-30 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**775** forecasts settled · **735** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**778** forecasts settled · **738** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,19 +10,19 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 707 | 70% | 22% |
-| Last 30 days | 570 | 70% | 23% |
+| All time | 710 | 70% | 22% |
+| Last 30 days | 573 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
 | Roundhill | 165 | 72% | 52% |
 | GraniteShares | 106 | 80% | 5% |
-| REX | 34 | 76% | 12% |
+| REX | 35 | 77% | 12% |
 | Defiance | 27 | 52% | 4% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
-| Amplify | 14 | 36% | 32% |
+| Amplify | 16 | 38% | 30% |
 | First Trust | 13 | 77% | 22% |
 | State Street | 11 | 100% | 19% |
 | Grayscale | 9 | 67% | 61% |
@@ -49,10 +49,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 447 | 68% | 26% |
+| range-prov-v1 | 449 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 220 | 74% | 18% |
+| range-v3 (current) | 221 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-30 | NDIV | $0.2556–$0.3579 | $0.4163 above |
 | 2026-12-30 | TSYY | $0.1459–$0.1588 | $0.1604 above |
 | 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-29 | MAAY | $0.052–$0.0558 | $0.046 below |
 | 2026-12-29 | GOOW | $0.0873–$0.3492 | $0.4201 above |
 | 2026-12-29 | AMDW | $0.2317–$0.9269 | $1.1756 above |
-| 2026-12-28 | EGGY | $0.4618–$0.5847 | $0.6 above |
 
 ## Check it yourself
 
