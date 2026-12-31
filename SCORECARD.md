@@ -2,7 +2,7 @@
 
 Updated 2026-12-31 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**804** forecasts settled · **763** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**806** forecasts settled · **765** scored · **41** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 735 | 71% | 22% |
-| Last 30 days | 595 | 70% | 23% |
+| All time | 737 | 71% | 22% |
+| Last 30 days | 597 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Roundhill | 168 | 71% | 51% |
 | GraniteShares | 106 | 80% | 5% |
 | REX | 36 | 78% | 11% |
-| Defiance | 33 | 58% | 6% |
+| Defiance | 34 | 59% | 6% |
 | Amplify | 29 | 62% | 21% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
@@ -37,9 +37,9 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | Main Management | 2 | 100% | 2% |
+| KraneShares | 2 | 0% | 80% |
 | Columbia | 2 | 100% | 4% |
 | NestYield | 2 | 0% | 50% |
-| KraneShares | 1 | 0% | 79% |
 | Fidelity | 1 | 100% | 10% |
 | Hartford | 1 | 100% | 3% |
 | T. Rowe Price | 1 | 0% | 36% |
@@ -52,7 +52,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 469 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 226 | 74% | 18% |
+| range-v3 (current) | 228 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-31 | KLIP | $0.3505–$0.4027 | $2 above |
 | 2026-12-31 | USOY | $0.0477–$0.0514 | $0.2811 above |
 | 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
 | 2026-12-30 | NVDW | $0.0563–$0.1911 | $0.2562 above |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
 | 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
-| 2026-12-29 | SOFR | $0.3162–$0.3358 | $0.3362 above |
 
 ## Check it yourself
 
