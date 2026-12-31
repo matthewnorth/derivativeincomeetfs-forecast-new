@@ -2,7 +2,7 @@
 
 Updated 2026-12-31 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**802** forecasts settled · **761** scored · **41** void (the answer was already public when it was made, so it does not count) · **274** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**804** forecasts settled · **763** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 733 | 71% | 22% |
-| Last 30 days | 593 | 70% | 22% |
+| All time | 735 | 71% | 22% |
+| Last 30 days | 595 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -19,7 +19,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Roundhill | 168 | 71% | 51% |
 | GraniteShares | 106 | 80% | 5% |
 | REX | 36 | 78% | 11% |
-| Defiance | 31 | 58% | 4% |
+| Defiance | 33 | 58% | 6% |
 | Amplify | 29 | 62% | 21% |
 | NEOS | 24 | 33% | 24% |
 | Kurv | 16 | 88% | 5% |
@@ -49,10 +49,10 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 468 | 69% | 26% |
+| range-prov-v1 | 469 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 225 | 75% | 17% |
+| range-v3 (current) | 226 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-31 | USOY | $0.0477–$0.0514 | $0.2811 above |
 | 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
 | 2026-12-30 | NVDW | $0.0563–$0.1911 | $0.2562 above |
 | 2026-12-30 | HAKY | $0.316–$0.4373 | $0.4529 above |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
 | 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
 | 2026-12-29 | SOFR | $0.3162–$0.3358 | $0.3362 above |
-| 2026-12-29 | TSII | $0.104–$0.1652 | $0.1008 below |
 
 ## Check it yourself
 
