@@ -2,7 +2,7 @@
 
 Updated 2026-12-30 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**794** forecasts settled · **754** scored · **40** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**795** forecasts settled · **755** scored · **40** void (the answer was already public when it was made, so it does not count) · **274** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,13 +10,13 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 726 | 71% | 22% |
-| Last 30 days | 589 | 70% | 22% |
+| All time | 727 | 70% | 22% |
+| Last 30 days | 590 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
-| Roundhill | 166 | 71% | 52% |
+| Roundhill | 167 | 71% | 52% |
 | GraniteShares | 106 | 80% | 5% |
 | REX | 36 | 78% | 11% |
 | Amplify | 29 | 62% | 21% |
@@ -49,7 +49,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 463 | 68% | 26% |
+| range-prov-v1 | 464 | 68% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 223 | 74% | 17% |
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
 | 2026-12-30 | NVDW | $0.0563–$0.1911 | $0.2562 above |
 | 2026-12-30 | HAKY | $0.316–$0.4373 | $0.4529 above |
 | 2026-12-30 | NDIV | $0.2556–$0.3579 | $0.4163 above |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
 | 2026-12-29 | SOFR | $0.3162–$0.3358 | $0.3362 above |
 | 2026-12-29 | TSII | $0.104–$0.1652 | $0.1008 below |
-| 2026-12-29 | MAAY | $0.052–$0.0558 | $0.046 below |
 
 ## Check it yourself
 
