@@ -1,6 +1,6 @@
 # Scorecard
 
-Updated 2026-12-30 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
+Updated 2026-12-31 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
 **797** forecasts settled · **757** scored · **40** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
@@ -11,7 +11,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | All time | 729 | 71% | 22% |
-| Last 30 days | 592 | 70% | 22% |
+| Last 30 days | 589 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
