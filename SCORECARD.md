@@ -2,7 +2,7 @@
 
 Updated 2027-01-01 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**813** forecasts settled · **772** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**816** forecasts settled · **775** scored · **41** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 744 | 70% | 22% |
-| Last 30 days | 601 | 70% | 23% |
+| All time | 747 | 70% | 22% |
+| Last 30 days | 604 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | First Trust | 13 | 77% | 22% |
 | Grayscale | 10 | 60% | 58% |
 | ProShares | 9 | 78% | 31% |
+| iShares | 5 | 40% | 37% |
 | Simplify | 5 | 100% | 4% |
 | JPMorgan | 4 | 75% | 14% |
 | VistaShares | 4 | 25% | 6% |
@@ -34,7 +35,6 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Invesco | 4 | 25% | 26% |
 | ca | 4 | 100% | 0% |
 | Westwood | 3 | 67% | 2% |
-| iShares | 3 | 33% | 35% |
 | Global X | 2 | 100% | 8% |
 | Main Management | 2 | 100% | 2% |
 | KraneShares | 2 | 0% | 80% |
@@ -43,16 +43,17 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Fidelity | 1 | 100% | 10% |
 | Hartford | 1 | 100% | 3% |
 | T. Rowe Price | 1 | 0% | 36% |
+| Madison | 1 | 0% | 52% |
 | Cullen | 1 | 100% | 12% |
 | mp | 1 | 100% | 25% |
 | ak | 1 | 100% | 43% |
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 471 | 69% | 25% |
+| range-prov-v1 | 473 | 68% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 233 | 74% | 18% |
+| range-v3 (current) | 234 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +70,8 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2027-01-01 | BALI | $0.2518–$0.5108 | $0.2084 below |
+| 2027-01-01 | CVRD | $0.1832–$0.4913 | $0.629 above |
 | 2027-01-01 | XDTE | $0.0996–$0.1865 | $1.5979 above |
 | 2027-01-01 | AZYY | $0.0896–$0.0954 | $0.079 below |
 | 2027-01-01 | ETCO | $0.0231–$0.052 | $0.062 above |
@@ -77,8 +80,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
 | 2026-12-30 | NVDW | $0.0563–$0.1911 | $0.2562 above |
 | 2026-12-30 | HAKY | $0.316–$0.4373 | $0.4529 above |
-| 2026-12-30 | NDIV | $0.2556–$0.3579 | $0.4163 above |
-| 2026-12-30 | TSYY | $0.1459–$0.1588 | $0.1604 above |
 
 ## Check it yourself
 
