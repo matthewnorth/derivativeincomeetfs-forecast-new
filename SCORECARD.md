@@ -2,7 +2,7 @@
 
 Updated 2026-12-31 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**808** forecasts settled · **767** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**809** forecasts settled · **768** scored · **41** void (the answer was already public when it was made, so it does not count) · **272** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 739 | 71% | 22% |
-| Last 30 days | 599 | 70% | 23% |
+| All time | 740 | 71% | 22% |
+| Last 30 days | 600 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -32,9 +32,9 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | TappAlpha | 4 | 50% | 7% |
 | Invesco | 4 | 25% | 26% |
 | ca | 4 | 100% | 0% |
+| JPMorgan | 3 | 67% | 15% |
 | Westwood | 3 | 67% | 2% |
 | iShares | 3 | 33% | 35% |
-| JPMorgan | 2 | 50% | 16% |
 | Global X | 2 | 100% | 8% |
 | Main Management | 2 | 100% | 2% |
 | KraneShares | 2 | 0% | 80% |
@@ -52,7 +52,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 471 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 228 | 74% | 18% |
+| range-v3 (current) | 229 | 74% | 18% |
 
 ## Cut warnings
 
