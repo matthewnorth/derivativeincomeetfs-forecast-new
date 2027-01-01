@@ -2,7 +2,7 @@
 
 Updated 2027-01-01 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**810** forecasts settled · **769** scored · **41** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**813** forecasts settled · **772** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,14 +10,14 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 741 | 71% | 22% |
-| Last 30 days | 598 | 70% | 23% |
+| All time | 744 | 70% | 22% |
+| Last 30 days | 601 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
 | YieldMax | 235 | 70% | 14% |
-| Roundhill | 168 | 71% | 51% |
-| GraniteShares | 106 | 80% | 5% |
+| Roundhill | 169 | 70% | 52% |
+| GraniteShares | 108 | 80% | 5% |
 | REX | 36 | 78% | 11% |
 | Defiance | 34 | 59% | 6% |
 | Amplify | 29 | 62% | 21% |
@@ -52,7 +52,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | range-prov-v1 | 471 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
-| range-v3 (current) | 230 | 74% | 18% |
+| range-v3 (current) | 233 | 74% | 18% |
 
 ## Cut warnings
 
@@ -69,6 +69,8 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2027-01-01 | XDTE | $0.0996–$0.1865 | $1.5979 above |
+| 2027-01-01 | AZYY | $0.0896–$0.0954 | $0.079 below |
 | 2027-01-01 | ETCO | $0.0231–$0.052 | $0.062 above |
 | 2026-12-31 | KLIP | $0.3505–$0.4027 | $2 above |
 | 2026-12-31 | USOY | $0.0477–$0.0514 | $0.2811 above |
@@ -77,8 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | HAKY | $0.316–$0.4373 | $0.4529 above |
 | 2026-12-30 | NDIV | $0.2556–$0.3579 | $0.4163 above |
 | 2026-12-30 | TSYY | $0.1459–$0.1588 | $0.1604 above |
-| 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
-| 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
 
 ## Check it yourself
 
