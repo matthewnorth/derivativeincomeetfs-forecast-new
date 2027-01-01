@@ -2,7 +2,7 @@
 
 Updated 2027-01-01 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**816** forecasts settled · **775** scored · **41** void (the answer was already public when it was made, so it does not count) · **275** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**817** forecasts settled · **776** scored · **41** void (the answer was already public when it was made, so it does not count) · **274** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 747 | 70% | 22% |
-| Last 30 days | 604 | 70% | 23% |
+| All time | 748 | 70% | 22% |
+| Last 30 days | 605 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -27,7 +27,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | First Trust | 13 | 77% | 22% |
 | Grayscale | 10 | 60% | 58% |
 | ProShares | 9 | 78% | 31% |
-| iShares | 5 | 40% | 37% |
+| iShares | 6 | 50% | 32% |
 | Simplify | 5 | 100% | 4% |
 | JPMorgan | 4 | 75% | 14% |
 | VistaShares | 4 | 25% | 6% |
@@ -50,7 +50,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 473 | 68% | 25% |
+| range-prov-v1 | 474 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 234 | 74% | 18% |
