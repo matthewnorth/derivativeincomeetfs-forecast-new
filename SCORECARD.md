@@ -2,7 +2,7 @@
 
 Updated 2026-12-31 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**807** forecasts settled · **766** scored · **41** void (the answer was already public when it was made, so it does not count) · **274** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**808** forecasts settled · **767** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 738 | 71% | 22% |
-| Last 30 days | 598 | 70% | 23% |
+| All time | 739 | 71% | 22% |
+| Last 30 days | 599 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -25,7 +25,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | Kurv | 16 | 88% | 5% |
 | State Street | 14 | 100% | 20% |
 | First Trust | 13 | 77% | 22% |
-| Grayscale | 9 | 67% | 61% |
+| Grayscale | 10 | 60% | 58% |
 | ProShares | 9 | 78% | 31% |
 | Simplify | 5 | 100% | 4% |
 | VistaShares | 4 | 25% | 6% |
@@ -49,7 +49,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 470 | 69% | 25% |
+| range-prov-v1 | 471 | 69% | 25% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 228 | 74% | 18% |
@@ -69,6 +69,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2027-01-01 | ETCO | $0.0231–$0.052 | $0.062 above |
 | 2026-12-31 | KLIP | $0.3505–$0.4027 | $2 above |
 | 2026-12-31 | USOY | $0.0477–$0.0514 | $0.2811 above |
 | 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
@@ -78,7 +79,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-30 | TSYY | $0.1459–$0.1588 | $0.1604 above |
 | 2026-12-30 | ACYQ | $0.3611–$0.4413 | $0.2186 below |
 | 2026-12-30 | ARMW | $0.105–$0.4201 | $0.4253 above |
-| 2026-12-30 | COWS | $0.0464–$0.113 | $0.0365 below |
 
 ## Check it yourself
 
