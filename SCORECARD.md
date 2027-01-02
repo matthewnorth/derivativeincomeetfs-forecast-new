@@ -2,7 +2,7 @@
 
 Updated 2027-01-01 (New York). Every forecast counted here was sealed by its hash before the payout was announced.
 
-**818** forecasts settled · **777** scored · **41** void (the answer was already public when it was made, so it does not count) · **273** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
+**820** forecasts settled · **779** scored · **41** void (the answer was already public when it was made, so it does not count) · **271** still open · 7 duplicates not counted (the same payout forecast twice, or under a fund's old ticker)
 
 ## Payout ranges
 
@@ -10,8 +10,8 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| All time | 749 | 70% | 22% |
-| Last 30 days | 606 | 70% | 23% |
+| All time | 751 | 70% | 22% |
+| Last 30 days | 608 | 70% | 23% |
 
 | Issuer | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
@@ -27,11 +27,11 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 | First Trust | 13 | 77% | 22% |
 | Grayscale | 10 | 60% | 58% |
 | ProShares | 9 | 78% | 31% |
-| iShares | 6 | 50% | 32% |
+| iShares | 7 | 43% | 37% |
+| TappAlpha | 5 | 60% | 5% |
 | Simplify | 5 | 100% | 4% |
 | JPMorgan | 4 | 75% | 14% |
 | VistaShares | 4 | 25% | 6% |
-| TappAlpha | 4 | 50% | 7% |
 | Invesco | 4 | 25% | 26% |
 | ca | 4 | 100% | 0% |
 | Westwood | 3 | 67% | 2% |
@@ -50,7 +50,7 @@ Each forecast gives an 80% range for a fund's next payout. If the ranges are hon
 
 | Model | Forecasts | Inside the range | Average error |
 | --- | --- | --- | --- |
-| range-prov-v1 | 475 | 69% | 25% |
+| range-prov-v1 | 477 | 69% | 26% |
 | range-v1 | 36 | 69% | 11% |
 | range-v2 | 4 | 100% | 6% |
 | range-v3 (current) | 234 | 74% | 18% |
@@ -70,6 +70,7 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 
 | Settled | Fund | Forecast range | Actual |
 | --- | --- | --- | --- |
+| 2027-01-02 | BALQ | $0.5271–$1.0686 | $0.4285 below |
 | 2027-01-01 | BALI | $0.2518–$0.5108 | $0.2084 below |
 | 2027-01-01 | CVRD | $0.1832–$0.4913 | $0.629 above |
 | 2027-01-01 | XDTE | $0.0996–$0.1865 | $1.5979 above |
@@ -79,7 +80,6 @@ Too few to judge yet: 28 warnings settled and 1 cuts among them. The comparison 
 | 2026-12-31 | USOY | $0.0477–$0.0514 | $0.2811 above |
 | 2026-12-30 | TSLW | $0.0196–$0.0785 | $0.1931 above |
 | 2026-12-30 | NVDW | $0.0563–$0.1911 | $0.2562 above |
-| 2026-12-30 | HAKY | $0.316–$0.4373 | $0.4529 above |
 
 ## Check it yourself
 
